@@ -1,0 +1,1153 @@
+policy,week,style,store,opening,incoming,order,arrival,low,target,high,markdown,demand,sales,lost,closing,action,revenue,expense,recovery,profit
+Adaptive,1,Box tee,Saket,101,0,101,1,68,101,160,0,27,27,0,74,Launch,34830,44736,0,-9906
+Adaptive,1,Box tee,Gurugram,73,0,73,1,53,73,100,0,18,18,0,55,Launch,23220,32340,0,-9120
+Adaptive,1,Box tee,Noida,58,0,58,1,37,58,91,0,17,17,0,41,Launch,21930,25684,0,-3754
+Adaptive,1,Box tee,Rajouri,62,0,62,1,40,62,93,0,12,12,0,50,Launch,15480,27480,0,-12000
+Adaptive,1,Rib tank,Saket,86,0,86,1,59,86,112,0,11,11,0,75,Launch,10890,29540,0,-18650
+Adaptive,1,Rib tank,Gurugram,56,0,56,1,38,56,82,0,10,10,0,46,Launch,9900,19224,0,-9324
+Adaptive,1,Rib tank,Noida,61,0,61,1,41,61,87,0,8,8,0,53,Launch,7920,20952,0,-13032
+Adaptive,1,Rib tank,Rajouri,49,0,49,1,33,49,70,0,8,8,0,41,Launch,7920,16824,0,-8904
+Adaptive,1,Wide jean,Saket,46,0,46,1,28,46,64,0,24,24,0,22,Launch,71760,54368,0,17392
+Adaptive,1,Wide jean,Gurugram,38,0,38,1,25,38,55,0,18,18,0,20,Launch,53820,44920,0,8900
+Adaptive,1,Wide jean,Noida,42,0,42,1,27,42,68,0,15,15,0,27,Launch,44850,49668,0,-4818
+Adaptive,1,Wide jean,Rajouri,29,0,29,1,18,29,49,0,9,9,0,20,Launch,26910,34300,0,-7390
+Adaptive,1,Cargo pant,Saket,44,0,44,1,31,44,70,0,11,11,0,33,Launch,28490,45892,0,-17402
+Adaptive,1,Cargo pant,Gurugram,47,0,47,1,29,47,70,0,8,8,0,39,Launch,20720,49036,0,-28316
+Adaptive,1,Cargo pant,Noida,48,0,48,1,25,48,67,0,9,9,0,39,Launch,23310,50076,0,-26766
+Adaptive,1,Cargo pant,Rajouri,28,0,28,1,19,28,44,0,7,7,0,21,Launch,18130,29204,0,-11074
+Adaptive,1,Linen shirt,Saket,66,0,66,1,39,66,89,0,6,6,0,60,Launch,13740,58650,0,-44910
+Adaptive,1,Linen shirt,Gurugram,67,0,67,1,44,67,101,0,21,21,0,46,Launch,48090,59479,0,-11389
+Adaptive,1,Linen shirt,Noida,48,0,48,1,35,48,78,0,11,11,0,37,Launch,25190,42628,0,-17438
+Adaptive,1,Linen shirt,Rajouri,41,0,41,1,21,41,60,0,5,5,0,36,Launch,11450,36429,0,-24979
+Adaptive,1,Satin blouse,Saket,57,0,57,1,34,57,78,0,23,23,0,34,Launch,45770,43456,0,2314
+Adaptive,1,Satin blouse,Gurugram,49,0,49,1,36,49,84,0,9,9,0,40,Launch,17910,37400,0,-19490
+Adaptive,1,Satin blouse,Noida,37,0,37,1,27,37,54,0,8,8,0,29,Launch,15920,28236,0,-12316
+Adaptive,1,Satin blouse,Rajouri,35,0,35,1,25,35,52,0,3,3,0,32,Launch,5970,26728,0,-20758
+Adaptive,1,City dress,Saket,54,0,54,1,31,54,72,0,15,15,0,39,Launch,52350,75216,0,-22866
+Adaptive,1,City dress,Gurugram,35,0,35,1,21,35,55,0,11,11,0,24,Launch,38390,48746,0,-10356
+Adaptive,1,City dress,Noida,29,0,29,1,18,29,49,0,7,7,0,22,Launch,24430,40398,0,-15968
+Adaptive,1,City dress,Rajouri,31,0,31,1,20,31,48,0,11,11,0,20,Launch,38390,43170,0,-4780
+Adaptive,1,Slip dress,Saket,69,0,69,1,44,69,108,0,10,10,0,59,Launch,27900,77516,0,-49616
+Adaptive,1,Slip dress,Gurugram,40,0,40,1,28,40,61,0,13,13,0,27,Launch,36270,44908,0,-8638
+Adaptive,1,Slip dress,Noida,46,0,46,1,30,46,73,0,10,10,0,36,Launch,27900,51664,0,-23764
+Adaptive,1,Slip dress,Rajouri,39,0,39,1,21,39,64,0,22,22,0,17,Launch,61380,43748,0,17632
+Adaptive,2,Box tee,Saket,74,0,20,4,67,94,109,0,19,19,0,55,Reorder,24510,10076,0,14434
+Adaptive,2,Box tee,Gurugram,55,0,4,4,49,59,85,0,16,16,0,39,Reorder,20640,2127.2,0,18512.8
+Adaptive,2,Box tee,Noida,41,0,19,4,36,60,73,0,15,15,0,26,Reorder,19350,9467.2,0,9882.8
+Adaptive,2,Box tee,Rajouri,50,0,0,0,40,49,59,0,18,18,0,32,Hold,23220,128,0,23092
+Adaptive,2,Rib tank,Saket,75,0,0,0,32,49,60,0,11,11,0,64,Hold,10890,256,0,10634
+Adaptive,2,Rib tank,Gurugram,46,0,0,0,28,41,60,0,13,13,0,33,Hold,12870,132,0,12738
+Adaptive,2,Rib tank,Noida,53,0,0,0,24,42,56,0,9,9,0,44,Hold,8910,176,0,8734
+Adaptive,2,Rib tank,Rajouri,41,0,0,0,26,36,45,0,14,14,0,27,Hold,13860,108,0,13752
+Adaptive,2,Wide jean,Saket,22,0,51,4,57,73,99,0,20,20,0,2,Reorder,59800,67409.6,0,-7609.6
+Adaptive,2,Wide jean,Gurugram,20,0,33,4,40,53,72,0,24,20,4,0,Reorder,59800,43612.8,0,16187.2
+Adaptive,2,Wide jean,Noida,27,0,24,4,41,51,67,0,12,12,0,15,Reorder,35880,31778.4,0,4101.6
+Adaptive,2,Wide jean,Rajouri,20,0,14,4,20,34,47,0,14,14,0,6,Reorder,41860,18526.4,0,23333.6
+Adaptive,2,Cargo pant,Saket,33,0,11,4,31,44,65,0,10,10,0,23,Reorder,25900,12904.8,0,12995.2
+Adaptive,2,Cargo pant,Gurugram,39,0,2,4,29,41,61,0,17,17,0,22,Reorder,44030,2417.6,0,41612.4
+Adaptive,2,Cargo pant,Noida,39,0,4,4,27,43,57,0,19,19,0,20,Reorder,49210,4739.2,0,44470.8
+Adaptive,2,Cargo pant,Rajouri,21,0,7,4,18,28,41,0,8,8,0,13,Reorder,20720,8205.6,0,12514.4
+Adaptive,2,Linen shirt,Saket,60,0,0,0,22,38,60,0,5,5,0,55,Hold,11450,220,0,11230
+Adaptive,2,Linen shirt,Gurugram,46,0,26,4,55,72,100,0,33,33,0,13,Reorder,75570,25823.2,0,49746.8
+Adaptive,2,Linen shirt,Noida,37,0,10,4,28,47,65,0,12,12,0,25,Reorder,27480,10012,0,17468
+Adaptive,2,Linen shirt,Rajouri,36,0,0,0,18,32,43,0,16,16,0,20,Hold,36640,80,0,36560
+Adaptive,2,Satin blouse,Saket,34,0,53,4,67,87,114,0,22,22,0,12,Reorder,43780,45161.6,0,-1381.6
+Adaptive,2,Satin blouse,Gurugram,40,0,7,4,27,47,63,0,14,14,0,26,Reorder,27860,6062.4,0,21797.6
+Adaptive,2,Satin blouse,Noida,29,0,5,4,19,34,48,0,7,7,0,22,Reorder,13930,4344,0,9586
+Adaptive,2,Satin blouse,Rajouri,32,0,0,0,19,27,41,0,13,13,0,19,Hold,25870,76,0,25794
+Adaptive,2,City dress,Saket,39,0,19,4,45,58,83,0,13,13,0,26,Reorder,45370,29683.2,0,15686.8
+Adaptive,2,City dress,Gurugram,24,0,17,4,31,41,61,0,11,11,0,13,Reorder,38390,26517.6,0,11872.4
+Adaptive,2,City dress,Noida,22,0,4,4,15,26,44,0,7,7,0,15,Reorder,24430,6287.2,0,18142.8
+Adaptive,2,City dress,Rajouri,20,0,15,4,24,35,51,0,21,20,1,0,Reorder,69800,23352,0,46448
+Adaptive,2,Slip dress,Saket,59,0,0,0,33,51,74,0,12,12,0,47,Hold,33480,188,0,33292
+Adaptive,2,Slip dress,Gurugram,27,0,27,4,31,54,68,0,12,12,0,15,Reorder,33480,33928.8,0,-448.8
+Adaptive,2,Slip dress,Noida,36,0,2,4,28,38,55,0,17,17,0,19,Reorder,47430,2584.8,0,44845.2
+Adaptive,2,Slip dress,Rajouri,17,0,49,4,28,66,93,0,18,17,1,0,Reorder,47430,61465.6,0,-14035.6
+Adaptive,3,Box tee,Saket,55,20,12,5,66,87,110,0,18,18,0,37,Reorder,23220,6061.6,0,17158.4
+Adaptive,3,Box tee,Gurugram,39,4,21,5,52,64,79,0,21,21,0,18,Reorder,27090,10420.8,0,16669.2
+Adaptive,3,Box tee,Noida,26,19,17,5,51,62,75,0,17,17,0,9,Reorder,21930,8413.6,0,13516.4
+Adaptive,3,Box tee,Rajouri,32,0,30,5,36,62,74,0,15,15,0,17,Reorder,19350,14852,0,4498
+Adaptive,3,Rib tank,Saket,64,0,0,0,34,48,62,0,5,5,0,59,Hold,4950,236,0,4714
+Adaptive,3,Rib tank,Gurugram,33,0,13,5,31,46,61,0,12,12,0,21,Reorder,11880,5034.4,0,6845.6
+Adaptive,3,Rib tank,Noida,44,0,0,0,28,40,50,0,8,8,0,36,Hold,7920,144,0,7776
+Adaptive,3,Rib tank,Rajouri,27,0,18,5,34,45,55,0,9,9,0,18,Reorder,8910,6926.4,0,1983.6
+Adaptive,3,Wide jean,Saket,2,51,28,5,67,81,107,0,17,2,15,0,Reorder,5980,37004.8,0,-31024.8
+Adaptive,3,Wide jean,Gurugram,0,33,44,5,64,77,98,0,20,0,20,0,Reorder,0,58150.4,0,-58150.4
+Adaptive,3,Wide jean,Noida,15,24,16,5,40,55,73,0,18,15,3,0,Reorder,44850,21145.6,0,23704.4
+Adaptive,3,Wide jean,Rajouri,6,14,22,5,33,42,58,0,18,6,12,0,Reorder,17940,29075.2,0,-11135.2
+Adaptive,3,Cargo pant,Saket,23,11,7,5,28,41,58,0,19,19,0,4,Reorder,49210,8169.6,0,41040.4
+Adaptive,3,Cargo pant,Gurugram,22,2,32,5,37,56,73,0,19,19,0,3,Reorder,49210,37285.6,0,11924.4
+Adaptive,3,Cargo pant,Noida,20,4,34,5,37,58,77,0,15,15,0,5,Reorder,38850,39623.2,0,-773.2
+Adaptive,3,Cargo pant,Rajouri,13,7,12,5,17,32,42,0,12,12,0,1,Reorder,31080,13981.6,0,17098.4
+Adaptive,3,Linen shirt,Saket,55,0,0,0,25,37,48,0,13,13,0,42,Hold,29770,168,0,29602
+Adaptive,3,Linen shirt,Gurugram,13,26,61,5,92,100,124,0,22,13,9,0,Reorder,29770,60463.2,0,-30693.2
+Adaptive,3,Linen shirt,Noida,25,10,13,5,34,48,62,0,6,6,0,19,Reorder,13740,12961.6,0,778.4
+Adaptive,3,Linen shirt,Rajouri,20,0,20,5,33,40,54,0,13,13,0,7,Reorder,29770,19852,0,9918
+Adaptive,3,Satin blouse,Saket,12,53,30,5,61,95,121,0,18,12,6,0,Reorder,23880,25536,0,-1656
+Adaptive,3,Satin blouse,Gurugram,26,7,16,5,22,49,73,0,16,16,0,10,Reorder,31840,13659.2,0,18180.8
+Adaptive,3,Satin blouse,Noida,22,5,9,5,20,36,52,0,8,8,0,14,Reorder,15920,7716.8,0,8203.2
+Adaptive,3,Satin blouse,Rajouri,19,0,20,5,27,39,49,0,11,11,0,8,Reorder,21890,17056,0,4834
+Adaptive,3,City dress,Saket,26,19,12,5,45,57,71,0,13,13,0,13,Reorder,45370,18733.6,0,26636.4
+Adaptive,3,City dress,Gurugram,13,17,15,5,31,45,57,0,14,13,1,0,Reorder,45370,23352,0,22018
+Adaptive,3,City dress,Noida,15,4,12,5,24,31,42,0,12,12,0,3,Reorder,41880,18693.6,0,23186.4
+Adaptive,3,City dress,Rajouri,0,15,43,5,39,58,73,0,19,0,19,0,Reorder,0,66942.4,0,-66942.4
+Adaptive,3,Slip dress,Saket,47,0,5,5,28,52,70,0,21,21,0,26,Reorder,58590,6376,0,52214
+Adaptive,3,Slip dress,Gurugram,15,27,2,5,22,44,67,0,19,15,4,0,Reorder,41850,2508.8,0,39341.2
+Adaptive,3,Slip dress,Noida,19,2,30,5,28,51,66,0,11,11,0,8,Reorder,30690,37664,0,-6974
+Adaptive,3,Slip dress,Rajouri,0,49,39,5,52,88,103,0,16,0,16,0,Reorder,0,48921.6,0,-48921.6
+Adaptive,4,Box tee,Saket,57,12,20,6,73,89,110,0,31,31,0,26,Reorder,39990,9960,0,30030
+Adaptive,4,Box tee,Gurugram,22,21,32,6,61,75,96,0,28,22,6,0,Reorder,28380,15769.6,0,12610.4
+Adaptive,4,Box tee,Noida,28,17,24,6,55,69,83,0,22,22,0,6,Reorder,28380,11851.2,0,16528.8
+Adaptive,4,Box tee,Rajouri,17,30,17,6,44,64,79,0,12,12,0,5,Reorder,15480,8397.6,0,7082.4
+Adaptive,4,Rib tank,Saket,59,0,0,0,16,40,48,0,8,8,0,51,Hold,7920,204,0,7716
+Adaptive,4,Rib tank,Gurugram,21,13,12,6,32,46,61,0,8,8,0,13,Reorder,7920,4621.6,0,3298.4
+Adaptive,4,Rib tank,Noida,36,0,1,6,25,37,49,0,7,7,0,29,Reorder,6930,496.8,0,6433.2
+Adaptive,4,Rib tank,Rajouri,18,18,7,6,26,43,62,0,10,10,0,8,Reorder,9900,2697.6,0,7202.4
+Adaptive,4,Wide jean,Saket,51,28,13,6,74,92,112,0,30,30,0,21,Reorder,89700,17264.8,0,72435.2
+Adaptive,4,Wide jean,Gurugram,33,44,8,6,68,85,113,0,23,23,0,10,Reorder,68770,10612.8,0,58157.2
+Adaptive,4,Wide jean,Noida,24,16,30,6,51,70,87,0,29,24,5,0,Reorder,71760,39648,0,32112
+Adaptive,4,Wide jean,Rajouri,14,22,12,6,38,48,59,0,20,14,6,0,Reorder,41860,15859.2,0,26000.8
+Adaptive,4,Cargo pant,Saket,15,7,38,6,34,60,71,0,17,15,2,0,Reorder,38850,44262.4,0,-5412.4
+Adaptive,4,Cargo pant,Gurugram,5,32,24,6,43,61,80,0,11,5,6,0,Reorder,12950,27955.2,0,-15005.2
+Adaptive,4,Cargo pant,Noida,9,34,22,6,45,65,85,0,19,9,10,0,Reorder,23310,25625.6,0,-2315.6
+Adaptive,4,Cargo pant,Rajouri,8,12,16,6,20,36,54,0,13,8,5,0,Reorder,20720,18636.8,0,2083.2
+Adaptive,4,Linen shirt,Saket,42,0,0,0,29,38,51,0,9,9,0,33,Hold,20610,132,0,20478
+Adaptive,4,Linen shirt,Gurugram,26,61,13,6,80,100,114,0,26,26,0,0,Reorder,59540,12885.6,0,46654.4
+Adaptive,4,Linen shirt,Noida,29,13,0,0,29,40,50,0,14,14,0,15,Hold,32060,60,0,32000
+Adaptive,4,Linen shirt,Rajouri,7,20,15,6,35,42,54,0,14,7,7,0,Reorder,16030,14868,0,1162
+Adaptive,4,Satin blouse,Saket,53,30,12,6,80,95,124,0,32,32,0,21,Reorder,63680,10298.4,0,53381.6
+Adaptive,4,Satin blouse,Gurugram,17,16,18,6,28,51,75,0,15,15,0,2,Reorder,29850,15329.6,0,14520.4
+Adaptive,4,Satin blouse,Noida,19,9,7,6,19,35,49,0,10,10,0,9,Reorder,19900,5994.4,0,13905.6
+Adaptive,4,Satin blouse,Rajouri,8,20,11,6,29,39,54,0,10,8,2,0,Reorder,15920,9363.2,0,6556.8
+Adaptive,4,City dress,Saket,32,12,9,6,40,53,66,0,14,14,0,18,Reorder,48860,14083.2,0,34776.8
+Adaptive,4,City dress,Gurugram,17,15,15,6,30,47,60,0,19,17,2,0,Reorder,59330,23352,0,35978
+Adaptive,4,City dress,Noida,7,12,12,6,20,31,43,0,13,7,6,0,Reorder,24430,18681.6,0,5748.4
+Adaptive,4,City dress,Rajouri,15,43,2,6,44,60,81,0,13,13,0,2,Reorder,45370,3121.6,0,42248.4
+Adaptive,4,Slip dress,Saket,26,5,20,6,26,51,75,0,18,18,0,8,Reorder,50220,25120,0,25100
+Adaptive,4,Slip dress,Gurugram,27,2,17,6,24,46,69,0,15,15,0,12,Reorder,41850,21372.8,0,20477.2
+Adaptive,4,Slip dress,Noida,10,30,6,6,36,46,61,0,13,10,3,0,Reorder,27900,7526.4,0,20373.6
+Adaptive,4,Slip dress,Rajouri,49,39,0,0,57,74,112,0,30,30,0,19,Hold,83700,76,0,83624
+Adaptive,5,Box tee,Saket,38,20,51,7,91,109,127,0,31,31,0,7,Reorder,39990,25160.8,0,14829.2
+Adaptive,5,Box tee,Gurugram,21,32,36,7,71,89,106,0,26,21,5,0,Reorder,27090,17740.8,0,9349.2
+Adaptive,5,Box tee,Noida,23,24,32,7,68,79,91,0,28,23,5,0,Reorder,29670,15769.6,0,13900.4
+Adaptive,5,Box tee,Rajouri,35,17,15,7,50,67,81,0,25,25,0,10,Reorder,32250,7432,0,24818
+Adaptive,5,Rib tank,Saket,51,0,0,0,31,42,50,0,20,20,0,31,Hold,19800,124,0,19676
+Adaptive,5,Rib tank,Gurugram,26,12,4,7,29,42,56,0,15,15,0,11,Reorder,14850,1567.2,0,13282.8
+Adaptive,5,Rib tank,Noida,29,1,5,7,28,35,43,0,12,12,0,17,Reorder,11880,1972,0,9908
+Adaptive,5,Rib tank,Rajouri,26,7,7,7,27,40,54,0,15,15,0,11,Reorder,14850,2709.6,0,12140.4
+Adaptive,5,Wide jean,Saket,49,13,38,7,68,100,129,0,30,30,0,19,Reorder,89700,50296.8,0,39403.2
+Adaptive,5,Wide jean,Gurugram,54,8,26,7,77,88,104,0,22,22,0,32,Reorder,65780,34489.6,0,31290.4
+Adaptive,5,Wide jean,Noida,16,30,32,7,61,78,112,0,25,16,9,0,Reorder,47840,42291.2,0,5548.8
+Adaptive,5,Wide jean,Rajouri,22,12,23,7,45,57,77,0,6,6,0,16,Reorder,17940,30460.8,0,-12520.8
+Adaptive,5,Cargo pant,Saket,7,38,19,7,32,64,81,0,25,7,18,0,Reorder,18130,22131.2,0,-4001.2
+Adaptive,5,Cargo pant,Gurugram,32,24,10,7,35,66,93,0,16,16,0,16,Reorder,41440,11712,0,29728
+Adaptive,5,Cargo pant,Noida,34,22,13,7,50,69,93,0,20,20,0,14,Reorder,51800,15198.4,0,36601.6
+Adaptive,5,Cargo pant,Rajouri,12,16,16,7,25,44,57,0,13,12,1,0,Reorder,31080,18636.8,0,12443.2
+Adaptive,5,Linen shirt,Saket,33,0,0,0,22,31,42,0,13,13,0,20,Hold,29770,80,0,29690
+Adaptive,5,Linen shirt,Gurugram,61,13,28,7,77,102,128,0,15,15,0,46,Reorder,34350,27937.6,0,6412.4
+Adaptive,5,Linen shirt,Noida,28,0,12,7,29,40,54,0,6,6,0,22,Reorder,13740,11982.4,0,1757.6
+Adaptive,5,Linen shirt,Rajouri,20,15,4,7,32,39,57,0,13,13,0,7,Reorder,29770,3992.8,0,25777.2
+Adaptive,5,Satin blouse,Saket,51,12,40,7,47,103,131,0,3,3,0,48,Reorder,5970,34240,0,-28270
+Adaptive,5,Satin blouse,Gurugram,18,18,16,7,35,52,73,0,4,4,0,14,Reorder,7960,13675.2,0,-5715.2
+Adaptive,5,Satin blouse,Noida,18,7,10,7,21,35,50,0,0,0,0,18,Reorder,0,8584,0,-8584
+Adaptive,5,Satin blouse,Rajouri,20,11,9,7,26,40,51,0,2,2,0,18,Reorder,3980,7732.8,0,-3752.8
+Adaptive,5,City dress,Saket,30,9,8,7,29,47,61,0,11,11,0,19,Reorder,38390,12530.4,0,25859.6
+Adaptive,5,City dress,Gurugram,15,15,15,7,28,45,59,0,15,15,0,0,Reorder,52350,23352,0,28998
+Adaptive,5,City dress,Noida,12,12,8,7,18,32,44,0,7,7,0,5,Reorder,24430,12474.4,0,11955.6
+Adaptive,5,City dress,Rajouri,45,2,0,0,31,46,61,0,9,9,0,36,Hold,31410,144,0,31266
+Adaptive,5,Slip dress,Saket,13,20,10,7,29,43,63,0,17,13,4,0,Reorder,36270,12544,0,23726
+Adaptive,5,Slip dress,Gurugram,14,17,16,7,33,47,59,0,18,14,4,0,Reorder,39060,20070.4,0,18989.6
+Adaptive,5,Slip dress,Noida,30,6,9,7,33,45,62,0,14,14,0,16,Reorder,39060,11353.6,0,27706.4
+Adaptive,5,Slip dress,Rajouri,58,0,26,7,53,84,102,0,34,34,0,24,Reorder,94860,32710.4,0,62149.6
+Adaptive,6,Box tee,Saket,27,51,37,8,81,115,128,0,54,27,27,0,Reorder,34830,18233.6,0,16596.4
+Adaptive,6,Box tee,Gurugram,32,36,35,8,69,103,114,0,47,32,15,0,Reorder,41280,17248,0,24032
+Adaptive,6,Box tee,Noida,24,32,29,8,70,85,105,0,23,23,0,1,Reorder,29670,14295.2,0,15374.8
+Adaptive,6,Box tee,Rajouri,27,15,26,8,51,68,91,0,17,17,0,10,Reorder,21930,12852.8,0,9077.2
+Adaptive,6,Rib tank,Saket,31,0,11,8,35,42,56,0,14,14,0,17,Reorder,13860,4256.8,0,9603.2
+Adaptive,6,Rib tank,Gurugram,23,4,14,8,30,41,48,0,13,13,0,10,Reorder,12870,5371.2,0,7498.8
+Adaptive,6,Rib tank,Noida,18,5,9,8,21,32,41,0,10,10,0,8,Reorder,9900,3459.2,0,6440.8
+Adaptive,6,Rib tank,Rajouri,18,7,17,8,20,42,51,0,13,13,0,5,Reorder,12870,6493.6,0,6376.4
+Adaptive,6,Wide jean,Saket,32,38,28,8,67,98,122,0,24,24,0,8,Reorder,71760,37036.8,0,34723.2
+Adaptive,6,Wide jean,Gurugram,40,26,14,8,63,80,104,0,33,33,0,7,Reorder,98670,18530.4,0,80139.6
+Adaptive,6,Wide jean,Noida,30,32,19,8,67,81,99,0,34,30,4,0,Reorder,89700,25110.4,0,64589.6
+Adaptive,6,Wide jean,Rajouri,28,23,0,0,28,38,53,0,31,28,3,0,Hold,83720,0,0,83720
+Adaptive,6,Cargo pant,Saket,38,19,4,8,35,61,81,0,25,25,0,13,Reorder,64750,4711.2,0,60038.8
+Adaptive,6,Cargo pant,Gurugram,40,10,7,8,30,57,75,0,35,35,0,5,Reorder,90650,8173.6,0,82476.4
+Adaptive,6,Cargo pant,Noida,36,13,14,8,35,63,79,0,20,20,0,16,Reorder,51800,16371.2,0,35428.8
+Adaptive,6,Cargo pant,Rajouri,16,16,8,8,32,40,56,0,15,15,0,1,Reorder,38850,9322.4,0,29527.6
+Adaptive,6,Linen shirt,Saket,20,0,6,8,20,26,39,0,5,5,0,15,Reorder,11450,6007.2,0,5442.8
+Adaptive,6,Linen shirt,Gurugram,59,28,0,0,37,55,80,0,20,20,0,39,Hold,45800,156,0,45644
+Adaptive,6,Linen shirt,Noida,22,12,0,0,26,31,41,0,10,10,0,12,Hold,22900,48,0,22852
+Adaptive,6,Linen shirt,Rajouri,22,4,7,8,27,33,45,0,15,15,0,7,Reorder,34350,6966.4,0,27383.6
+Adaptive,6,Satin blouse,Saket,60,40,0,0,15,26,37,30,13,13,0,47,Mark down,18109,188,0,17921
+Adaptive,6,Satin blouse,Gurugram,32,16,0,0,26,42,55,0,6,6,0,26,Hold,11940,104,0,11836
+Adaptive,6,Satin blouse,Noida,25,10,0,0,13,26,34,0,3,3,0,22,Hold,5970,88,0,5882
+Adaptive,6,Satin blouse,Rajouri,29,9,0,0,18,30,39,0,3,3,0,26,Hold,5970,104,0,5866
+Adaptive,6,City dress,Saket,28,8,4,8,21,40,54,0,9,9,0,19,Reorder,31410,6303.2,0,25106.8
+Adaptive,6,City dress,Gurugram,15,15,15,8,39,45,60,0,21,15,6,0,Reorder,52350,23352,0,28998
+Adaptive,6,City dress,Noida,17,8,2,8,19,27,38,0,6,6,0,11,Reorder,20940,3157.6,0,17782.4
+Adaptive,6,City dress,Rajouri,38,0,0,0,21,33,46,0,21,21,0,17,Hold,73290,68,0,73222
+Adaptive,6,Slip dress,Saket,20,10,11,8,28,41,64,0,19,19,0,1,Reorder,53010,13802.4,0,39207.6
+Adaptive,6,Slip dress,Gurugram,17,16,10,8,29,43,56,0,26,17,9,0,Reorder,47430,12544,0,34886
+Adaptive,6,Slip dress,Noida,22,9,5,8,24,36,53,0,16,16,0,6,Reorder,44640,6296,0,38344
+Adaptive,6,Slip dress,Rajouri,24,26,18,8,36,68,92,0,25,24,1,0,Reorder,66960,22579.2,0,44380.8
+Adaptive,7,Box tee,Saket,51,37,23,9,96,111,124,0,34,34,0,17,Reorder,43860,11402.4,0,32457.6
+Adaptive,7,Box tee,Gurugram,36,35,25,9,83,96,121,0,27,27,0,9,Reorder,34830,12356,0,22474
+Adaptive,7,Box tee,Noida,33,29,19,9,67,81,93,0,33,33,0,0,Reorder,42570,9363.2,0,33206.8
+Adaptive,7,Box tee,Rajouri,25,26,10,9,49,61,70,0,17,17,0,8,Reorder,21930,4960,0,16970
+Adaptive,7,Rib tank,Saket,17,11,10,9,23,38,44,0,18,17,1,0,Reorder,16830,3808,0,13022
+Adaptive,7,Rib tank,Gurugram,14,14,8,9,27,36,46,0,18,14,4,0,Reorder,13860,3046.4,0,10813.6
+Adaptive,7,Rib tank,Noida,13,9,5,9,22,27,39,0,11,11,0,2,Reorder,10890,1912,0,8978
+Adaptive,7,Rib tank,Rajouri,12,17,3,9,22,32,45,0,20,12,8,0,Reorder,11880,1142.4,0,10737.6
+Adaptive,7,Wide jean,Saket,46,28,6,9,67,80,102,0,32,32,0,14,Reorder,95680,7985.6,0,87694.4
+Adaptive,7,Wide jean,Gurugram,33,14,33,9,60,80,99,0,37,33,4,0,Reorder,98670,43612.8,0,55057.2
+Adaptive,7,Wide jean,Noida,32,19,33,9,69,84,101,0,31,31,0,1,Reorder,92690,43616.8,0,49073.2
+Adaptive,7,Wide jean,Rajouri,23,0,29,9,40,52,78,0,20,20,0,3,Reorder,59800,38338.4,0,21461.6
+Adaptive,7,Cargo pant,Saket,32,4,19,9,41,55,72,0,28,28,0,4,Reorder,72520,22147.2,0,50372.8
+Adaptive,7,Cargo pant,Gurugram,15,7,39,9,40,61,75,0,23,15,8,0,Reorder,38850,45427.2,0,-6577.2
+Adaptive,7,Cargo pant,Noida,29,14,12,9,32,55,70,0,21,21,0,8,Reorder,54390,14009.6,0,40380.4
+Adaptive,7,Cargo pant,Rajouri,17,8,12,9,26,37,53,0,12,12,0,5,Reorder,31080,13997.6,0,17082.4
+Adaptive,7,Linen shirt,Saket,15,6,3,9,17,24,32,0,4,4,0,11,Reorder,9160,3017.6,0,6142.4
+Adaptive,7,Linen shirt,Gurugram,67,0,0,0,34,44,58,0,14,14,0,53,Hold,32060,212,0,31848
+Adaptive,7,Linen shirt,Noida,24,0,3,9,14,27,38,0,8,8,0,16,Reorder,18320,3037.6,0,15282.4
+Adaptive,7,Linen shirt,Rajouri,11,7,14,9,23,32,42,0,11,11,0,0,Reorder,25190,13876.8,0,11313.2
+Adaptive,7,Satin blouse,Saket,87,0,0,0,10,19,26,30,11,11,0,76,Clearance,15323,304,0,15019
+Adaptive,7,Satin blouse,Gurugram,42,0,0,0,15,26,43,0,5,5,0,37,Hold,9950,148,0,9802
+Adaptive,7,Satin blouse,Noida,32,0,0,0,13,18,32,0,1,1,0,31,Hold,1990,124,0,1866
+Adaptive,7,Satin blouse,Rajouri,35,0,0,0,10,17,29,0,2,2,0,33,Hold,3980,132,0,3848
+Adaptive,7,City dress,Saket,27,4,0,0,20,28,42,0,17,17,0,10,Hold,59330,40,0,59290
+Adaptive,7,City dress,Gurugram,15,15,11,9,26,41,60,0,15,15,0,0,Reorder,52350,17124.8,0,35225.2
+Adaptive,7,City dress,Noida,19,2,0,0,10,18,25,0,8,8,0,11,Hold,27920,44,0,27876
+Adaptive,7,City dress,Rajouri,17,0,14,9,18,31,41,0,16,16,0,1,Reorder,55840,21799.2,0,34040.8
+Adaptive,7,Slip dress,Saket,11,11,11,9,17,33,55,0,9,9,0,2,Reorder,25110,13806.4,0,11303.6
+Adaptive,7,Slip dress,Gurugram,16,10,10,9,25,36,50,0,13,13,0,3,Reorder,36270,12556,0,23714
+Adaptive,7,Slip dress,Noida,15,5,12,9,21,32,49,0,12,12,0,3,Reorder,33480,15064.8,0,18415.2
+Adaptive,7,Slip dress,Rajouri,26,18,19,9,28,63,84,0,22,22,0,4,Reorder,61380,23849.6,0,37530.4
+Adaptive,8,Box tee,Saket,54,23,20,10,77,97,112,0,33,33,0,21,Reorder,42570,9940,0,32630
+Adaptive,8,Box tee,Gurugram,44,25,17,10,65,86,98,0,32,32,0,12,Reorder,41280,8425.6,0,32854.4
+Adaptive,8,Box tee,Noida,29,19,26,10,59,74,84,0,26,26,0,3,Reorder,33540,12824.8,0,20715.2
+Adaptive,8,Box tee,Rajouri,34,10,9,10,42,53,68,0,40,34,6,0,Reorder,43860,4435.2,0,39424.8
+Adaptive,8,Rib tank,Saket,11,10,15,10,20,36,44,0,14,11,3,0,Reorder,10890,5712,0,5178
+Adaptive,8,Rib tank,Gurugram,14,8,14,10,19,36,47,0,9,9,0,5,Reorder,8910,5351.2,0,3558.8
+Adaptive,8,Rib tank,Noida,11,5,6,10,15,22,29,0,4,4,0,7,Reorder,3960,2312.8,0,1647.2
+Adaptive,8,Rib tank,Rajouri,17,3,8,10,15,28,40,0,15,15,0,2,Reorder,14850,3054.4,0,11795.6
+Adaptive,8,Wide jean,Saket,42,6,28,10,57,76,87,0,32,32,0,10,Reorder,95680,37044.8,0,58635.2
+Adaptive,8,Wide jean,Gurugram,14,33,29,10,61,76,92,0,28,14,14,0,Reorder,41860,38326.4,0,3533.6
+Adaptive,8,Wide jean,Noida,20,33,22,10,58,75,89,0,22,20,2,0,Reorder,59800,29075.2,0,30724.8
+Adaptive,8,Wide jean,Rajouri,3,29,16,10,41,48,59,0,22,3,19,0,Reorder,8970,21145.6,0,-12175.6
+Adaptive,8,Cargo pant,Saket,8,19,23,10,27,50,69,0,26,8,18,0,Reorder,20720,26790.4,0,-6070.4
+Adaptive,8,Cargo pant,Gurugram,7,39,6,10,26,52,78,0,29,7,22,0,Reorder,18130,6988.8,0,11141.2
+Adaptive,8,Cargo pant,Noida,22,12,17,10,26,51,61,0,20,20,0,2,Reorder,51800,19809.6,0,31990.4
+Adaptive,8,Cargo pant,Rajouri,13,12,7,10,20,32,45,0,13,13,0,0,Reorder,33670,8153.6,0,25516.4
+Adaptive,8,Linen shirt,Saket,17,3,0,0,14,19,27,0,4,4,0,13,Hold,9160,52,0,9108
+Adaptive,8,Linen shirt,Gurugram,53,0,0,0,21,34,49,0,14,14,0,39,Hold,32060,156,0,31904
+Adaptive,8,Linen shirt,Noida,16,3,3,10,11,22,28,0,3,3,0,13,Reorder,6870,3025.6,0,3844.4
+Adaptive,8,Linen shirt,Rajouri,7,14,4,10,14,25,34,0,14,7,7,0,Reorder,16030,3964.8,0,12065.2
+Adaptive,8,Satin blouse,Saket,76,0,0,0,10,18,25,30,10,10,0,66,Clearance,13930,264,0,13666
+Adaptive,8,Satin blouse,Gurugram,37,0,0,0,7,17,26,15,3,3,0,34,Mark down,5074.5,136,0,4938.5
+Adaptive,8,Satin blouse,Noida,31,0,0,0,5,11,21,15,4,4,0,27,Mark down,6766,108,0,6658
+Adaptive,8,Satin blouse,Rajouri,33,0,0,0,5,9,23,15,7,7,0,26,Mark down,11840.5,104,0,11736.5
+Adaptive,8,City dress,Saket,14,0,19,10,24,33,39,0,9,9,0,5,Reorder,31410,29599.2,0,1810.8
+Adaptive,8,City dress,Gurugram,15,11,11,10,27,37,53,0,13,13,0,2,Reorder,45370,17132.8,0,28237.2
+Adaptive,8,City dress,Noida,13,0,4,10,13,17,25,0,7,7,0,6,Reorder,24430,6251.2,0,18178.8
+Adaptive,8,City dress,Rajouri,1,14,15,10,21,30,44,0,17,1,16,0,Reorder,3490,23352,0,-19862
+Adaptive,8,Slip dress,Saket,13,11,0,0,16,24,50,0,2,2,0,11,Hold,5580,44,0,5536
+Adaptive,8,Slip dress,Gurugram,13,10,6,10,18,29,44,0,0,0,0,13,Reorder,0,7578.4,0,-7578.4
+Adaptive,8,Slip dress,Noida,8,12,9,10,14,29,42,0,0,0,0,8,Reorder,0,11321.6,0,-11321.6
+Adaptive,8,Slip dress,Rajouri,22,19,6,10,31,47,79,0,3,3,0,19,Reorder,8370,7602.4,0,767.6
+Adaptive,9,Box tee,Saket,44,20,22,11,71,86,97,0,33,33,0,11,Reorder,42570,10885.6,0,31684.4
+Adaptive,9,Box tee,Gurugram,37,17,19,11,59,73,83,0,37,37,0,0,Reorder,47730,9363.2,0,38366.8
+Adaptive,9,Box tee,Noida,22,26,18,11,52,66,84,0,27,22,5,0,Reorder,28380,8870.4,0,19509.6
+Adaptive,9,Box tee,Rajouri,10,9,49,11,52,68,116,0,27,10,17,0,Reorder,12900,24147.2,0,-11247.2
+Adaptive,9,Rib tank,Saket,10,15,2,11,15,27,57,0,9,9,0,1,Reorder,8910,765.6,0,8144.4
+Adaptive,9,Rib tank,Gurugram,13,14,0,0,14,23,31,0,12,12,0,1,Hold,11880,4,0,11876
+Adaptive,9,Rib tank,Noida,12,6,2,11,12,20,28,0,7,7,0,5,Reorder,6930,781.6,0,6148.4
+Adaptive,9,Rib tank,Rajouri,5,8,11,11,13,24,32,0,12,5,7,0,Reorder,4950,4188.8,0,761.2
+Adaptive,9,Wide jean,Saket,16,28,25,11,37,69,80,0,30,16,14,0,Reorder,47840,33040,0,14800
+Adaptive,9,Wide jean,Gurugram,33,29,5,11,56,67,83,0,23,23,0,10,Reorder,68770,6648,0,62122
+Adaptive,9,Wide jean,Noida,33,22,8,11,55,63,77,0,20,20,0,13,Reorder,59800,10624.8,0,49175.2
+Adaptive,9,Wide jean,Rajouri,29,16,0,0,35,43,59,0,17,17,0,12,Hold,50830,48,0,50782
+Adaptive,9,Cargo pant,Saket,19,23,10,11,25,52,66,0,20,19,1,0,Reorder,49210,11648,0,37562
+Adaptive,9,Cargo pant,Gurugram,39,6,4,11,27,49,64,0,15,15,0,24,Reorder,38850,4755.2,0,34094.8
+Adaptive,9,Cargo pant,Noida,14,17,14,11,32,45,62,0,14,14,0,0,Reorder,36260,16307.2,0,19952.8
+Adaptive,9,Cargo pant,Rajouri,12,7,12,11,16,31,41,0,13,12,1,0,Reorder,31080,13977.6,0,17102.4
+Adaptive,9,Linen shirt,Saket,16,0,0,0,12,16,22,0,9,9,0,7,Hold,20610,28,0,20582
+Adaptive,9,Linen shirt,Gurugram,39,0,0,0,19,30,40,0,19,19,0,20,Hold,43510,80,0,43430
+Adaptive,9,Linen shirt,Noida,16,3,0,0,13,17,25,0,5,5,0,11,Hold,11450,44,0,11406
+Adaptive,9,Linen shirt,Rajouri,14,4,3,11,14,21,31,0,10,10,0,4,Reorder,22900,2989.6,0,19910.4
+Adaptive,9,Satin blouse,Saket,66,0,0,0,7,15,24,45,14,14,0,52,Mark down,15323,208,0,15115
+Adaptive,9,Satin blouse,Gurugram,34,0,0,0,6,14,21,15,6,6,0,28,Clearance,10149,112,0,10037
+Adaptive,9,Satin blouse,Noida,27,0,0,0,5,10,18,15,6,6,0,21,Clearance,10149,84,0,10065
+Adaptive,9,Satin blouse,Rajouri,26,0,0,0,2,11,18,15,3,3,0,23,Clearance,5074.5,92,0,4982.5
+Adaptive,9,City dress,Saket,5,19,2,11,20,26,37,0,8,5,3,0,Reorder,17450,3113.6,0,14336.4
+Adaptive,9,City dress,Gurugram,13,11,11,11,22,35,52,0,11,11,0,2,Reorder,38390,17132.8,0,21257.2
+Adaptive,9,City dress,Noida,6,4,7,11,12,17,26,0,4,4,0,2,Reorder,13960,10905.6,0,3054.4
+Adaptive,9,City dress,Rajouri,14,15,0,0,20,29,38,0,11,11,0,3,Hold,38390,12,0,38378
+Adaptive,9,Slip dress,Saket,22,0,10,11,18,32,43,0,1,1,0,21,Reorder,2790,12628,0,-9838
+Adaptive,9,Slip dress,Gurugram,23,6,0,0,11,17,37,0,0,0,0,23,Hold,0,92,0,-92
+Adaptive,9,Slip dress,Noida,20,9,0,0,12,19,39,0,4,4,0,16,Hold,11160,64,0,11096
+Adaptive,9,Slip dress,Rajouri,38,6,0,0,10,15,32,15,3,3,0,35,Mark down,7114.5,140,0,6974.5
+Adaptive,10,Box tee,Saket,31,22,25,12,61,78,92,0,36,31,5,0,Reorder,39990,12320,0,27670
+Adaptive,10,Box tee,Gurugram,17,19,32,12,47,68,95,0,19,17,2,0,Reorder,21930,15769.6,0,6160.4
+Adaptive,10,Box tee,Noida,26,18,14,12,42,58,71,0,34,26,8,0,Reorder,33540,6899.2,0,26640.8
+Adaptive,10,Box tee,Rajouri,9,49,11,12,48,69,112,0,14,9,5,0,Reorder,11610,5420.8,0,6189.2
+Adaptive,10,Rib tank,Saket,16,2,3,12,14,21,28,0,3,3,0,13,Reorder,2970,1194.4,0,1775.6
+Adaptive,10,Rib tank,Gurugram,15,0,7,12,14,22,30,0,1,1,0,14,Reorder,990,2721.6,0,-1731.6
+Adaptive,10,Rib tank,Noida,11,2,1,12,8,14,21,0,6,6,0,5,Reorder,5940,400.8,0,5539.2
+Adaptive,10,Rib tank,Rajouri,8,11,4,12,15,23,32,0,8,8,0,0,Reorder,7920,1523.2,0,6396.8
+Adaptive,10,Wide jean,Saket,28,25,12,12,55,65,77,0,33,28,5,0,Reorder,83720,15859.2,0,67860.8
+Adaptive,10,Wide jean,Gurugram,39,5,15,12,46,59,76,0,25,25,0,14,Reorder,74750,19880,0,54870
+Adaptive,10,Wide jean,Noida,35,8,14,12,45,57,66,0,25,25,0,10,Reorder,74750,18542.4,0,56207.6
+Adaptive,10,Wide jean,Rajouri,28,0,10,12,29,38,54,0,16,16,0,12,Reorder,47840,13264,0,34576
+Adaptive,10,Cargo pant,Saket,23,10,12,12,19,45,64,0,17,17,0,6,Reorder,44030,14001.6,0,30028.4
+Adaptive,10,Cargo pant,Gurugram,30,4,5,12,17,39,55,0,13,13,0,17,Reorder,33670,5892,0,27778
+Adaptive,10,Cargo pant,Noida,17,14,10,12,18,41,58,0,17,17,0,0,Reorder,44030,11648,0,32382
+Adaptive,10,Cargo pant,Rajouri,7,12,8,12,14,27,41,0,10,7,3,0,Reorder,18130,9318.4,0,8811.6
+Adaptive,10,Linen shirt,Saket,7,0,9,12,9,16,22,0,5,5,0,2,Reorder,11450,8928.8,0,2521.2
+Adaptive,10,Linen shirt,Gurugram,20,0,15,12,22,35,46,0,9,9,0,11,Reorder,20610,14912,0,5698
+Adaptive,10,Linen shirt,Noida,14,0,0,0,10,14,23,0,5,5,0,9,Hold,11450,36,0,11414
+Adaptive,10,Linen shirt,Rajouri,8,3,10,12,16,21,31,0,3,3,0,5,Reorder,6870,9932,0,-3062
+Adaptive,10,Satin blouse,Saket,52,0,0,0,6,18,23,45,16,16,0,36,Clearance,17512,144,0,17368
+Adaptive,10,Satin blouse,Gurugram,28,0,0,0,8,13,22,30,2,2,0,26,Mark down,2786,104,0,2682
+Adaptive,10,Satin blouse,Noida,21,0,0,0,5,9,14,30,5,5,0,16,Mark down,6965,64,0,6901
+Adaptive,10,Satin blouse,Rajouri,23,0,0,0,3,11,17,30,2,2,0,21,Mark down,2786,84,0,2702
+Adaptive,10,City dress,Saket,19,2,12,12,21,33,46,0,11,11,0,8,Reorder,38390,18713.6,0,19676.4
+Adaptive,10,City dress,Gurugram,13,11,9,12,19,33,49,0,8,8,0,5,Reorder,27920,14031.2,0,13888.8
+Adaptive,10,City dress,Noida,6,7,1,12,8,14,24,0,3,3,0,3,Reorder,10470,1568.8,0,8901.2
+Adaptive,10,City dress,Rajouri,18,0,16,12,17,34,42,0,4,4,0,14,Reorder,13960,24964.8,0,-11004.8
+Adaptive,10,Slip dress,Saket,21,10,0,0,6,17,36,15,3,3,0,18,Mark down,7114.5,72,0,7042.5
+Adaptive,10,Slip dress,Gurugram,29,0,0,0,4,12,19,30,3,3,0,26,Mark down,5859,104,0,5755
+Adaptive,10,Slip dress,Noida,25,0,0,0,9,17,32,0,2,2,0,23,Hold,5580,92,0,5488
+Adaptive,10,Slip dress,Rajouri,41,0,0,0,10,17,29,30,2,2,0,39,Mark down,3906,156,0,3750
+Adaptive,11,Box tee,Saket,22,25,0,0,42,49,59,0,24,22,2,0,Run out,28380,0,0,28380
+Adaptive,11,Box tee,Gurugram,19,32,0,0,35,44,58,0,21,19,2,0,Run out,24510,0,0,24510
+Adaptive,11,Box tee,Noida,18,14,0,0,26,38,47,0,22,18,4,0,Run out,23220,0,0,23220
+Adaptive,11,Box tee,Rajouri,49,11,0,0,24,39,61,0,18,18,0,31,Run out,23220,124,0,23096
+Adaptive,11,Rib tank,Saket,15,3,0,0,10,14,18,15,1,1,0,14,Mark down,841.5,56,0,785.5
+Adaptive,11,Rib tank,Gurugram,14,7,0,0,9,14,19,15,0,0,0,14,Mark down,0,56,0,-56
+Adaptive,11,Rib tank,Noida,7,1,0,0,5,9,14,0,1,1,0,6,Run out,990,24,0,966
+Adaptive,11,Rib tank,Rajouri,11,4,0,0,7,15,22,0,1,1,0,10,Run out,990,40,0,950
+Adaptive,11,Wide jean,Saket,25,12,0,0,28,44,51,0,22,22,0,3,Run out,65780,12,0,65768
+Adaptive,11,Wide jean,Gurugram,19,15,0,0,25,37,50,0,21,19,2,0,Run out,56810,0,0,56810
+Adaptive,11,Wide jean,Noida,18,14,0,0,28,39,46,0,23,18,5,0,Run out,53820,0,0,53820
+Adaptive,11,Wide jean,Rajouri,12,10,0,0,21,25,33,0,19,12,7,0,Run out,35880,0,0,35880
+Adaptive,11,Cargo pant,Saket,16,12,0,0,21,34,44,0,12,12,0,4,Run out,31080,16,0,31064
+Adaptive,11,Cargo pant,Gurugram,21,5,0,0,21,33,44,0,16,16,0,5,Run out,41440,20,0,41420
+Adaptive,11,Cargo pant,Noida,14,10,0,0,23,31,41,0,16,14,2,0,Run out,36260,0,0,36260
+Adaptive,11,Cargo pant,Rajouri,12,8,0,0,15,23,33,0,5,5,0,7,Run out,12950,28,0,12922
+Adaptive,11,Linen shirt,Saket,2,9,0,0,8,12,18,0,2,2,0,0,Run out,4580,0,0,4580
+Adaptive,11,Linen shirt,Gurugram,11,15,0,0,16,24,30,0,0,0,0,11,Run out,0,44,0,-44
+Adaptive,11,Linen shirt,Noida,9,0,0,0,6,10,15,0,2,2,0,7,Run out,4580,28,0,4552
+Adaptive,11,Linen shirt,Rajouri,8,10,0,0,11,15,21,0,2,2,0,6,Run out,4580,24,0,4556
+Adaptive,11,Satin blouse,Saket,36,0,0,0,5,9,17,45,17,17,0,19,Clearance,18606.5,76,0,18530.5
+Adaptive,11,Satin blouse,Gurugram,26,0,0,0,7,11,16,30,8,8,0,18,Clearance,11144,72,0,11072
+Adaptive,11,Satin blouse,Noida,16,0,0,0,4,7,12,30,4,4,0,12,Clearance,5572,48,0,5524
+Adaptive,11,Satin blouse,Rajouri,21,0,0,0,3,7,12,30,3,3,0,18,Clearance,4179,72,0,4107
+Adaptive,11,City dress,Saket,10,12,0,0,19,22,29,0,11,10,1,0,Run out,34900,0,0,34900
+Adaptive,11,City dress,Gurugram,16,9,0,0,14,26,35,0,15,15,0,1,Run out,52350,4,0,52346
+Adaptive,11,City dress,Noida,10,1,0,0,7,11,16,0,4,4,0,6,Run out,13960,24,0,13936
+Adaptive,11,City dress,Rajouri,14,16,0,0,14,25,30,0,13,13,0,1,Run out,45370,4,0,45366
+Adaptive,11,Slip dress,Saket,28,0,0,0,7,12,19,30,5,5,0,23,Mark down,9765,92,0,9673
+Adaptive,11,Slip dress,Gurugram,26,0,0,0,3,7,12,45,3,3,0,23,Mark down,4603.5,92,0,4511.5
+Adaptive,11,Slip dress,Noida,23,0,0,0,6,10,19,30,5,5,0,18,Mark down,9765,72,0,9693
+Adaptive,11,Slip dress,Rajouri,39,0,0,0,4,9,15,45,7,7,0,32,Mark down,10741.5,128,0,10613.5
+Adaptive,12,Box tee,Saket,25,0,0,0,17,21,33,0,32,25,7,0,Run out,32250,0,0,32250
+Adaptive,12,Box tee,Gurugram,32,0,0,0,13,20,29,15,16,16,0,16,Mark down,17544,64,1056,18536
+Adaptive,12,Box tee,Noida,14,0,0,0,15,19,26,0,12,12,0,2,Run out,15480,8,132,15604
+Adaptive,12,Box tee,Rajouri,42,0,0,0,12,17,22,30,23,23,0,19,Mark down,20769,76,1254,21947
+Adaptive,12,Rib tank,Saket,17,0,0,0,3,7,10,30,3,3,0,14,Mark down,2079,56,714,2737
+Adaptive,12,Rib tank,Gurugram,21,0,0,0,3,6,9,45,3,3,0,18,Mark down,1633.5,72,918,2479.5
+Adaptive,12,Rib tank,Noida,7,0,0,0,2,5,8,0,0,0,0,7,Run out,0,28,357,329
+Adaptive,12,Rib tank,Rajouri,14,0,0,0,4,6,9,30,1,1,0,13,Mark down,693,52,663,1304
+Adaptive,12,Wide jean,Saket,15,0,0,0,15,19,28,0,16,15,1,0,Run out,44850,0,0,44850
+Adaptive,12,Wide jean,Gurugram,15,0,0,0,18,21,29,0,20,15,5,0,Run out,44850,0,0,44850
+Adaptive,12,Wide jean,Noida,14,0,0,0,15,19,25,0,17,14,3,0,Run out,41860,0,0,41860
+Adaptive,12,Wide jean,Rajouri,10,0,0,0,9,13,20,0,20,10,10,0,Run out,29900,0,0,29900
+Adaptive,12,Cargo pant,Saket,16,0,0,0,14,16,22,0,2,2,0,14,Run out,5180,56,2184,7308
+Adaptive,12,Cargo pant,Gurugram,10,0,0,0,13,17,23,0,3,3,0,7,Run out,7770,28,1092,8834
+Adaptive,12,Cargo pant,Noida,10,0,0,0,13,19,25,0,3,3,0,7,Run out,7770,28,1092,8834
+Adaptive,12,Cargo pant,Rajouri,15,0,0,0,6,10,16,15,4,4,0,11,Mark down,8806,44,1716,10478
+Adaptive,12,Linen shirt,Saket,9,0,0,0,4,7,10,0,1,1,0,8,Run out,2290,32,1062,3320
+Adaptive,12,Linen shirt,Gurugram,26,0,0,0,6,9,14,30,2,2,0,24,Mark down,3206,96,3186,6296
+Adaptive,12,Linen shirt,Noida,7,0,0,0,3,6,8,0,0,0,0,7,Run out,0,28,929.25,901.25
+Adaptive,12,Linen shirt,Rajouri,16,0,0,0,4,6,11,30,4,4,0,12,Mark down,6412,48,1593,7957
+Adaptive,12,Satin blouse,Saket,19,0,0,0,5,8,10,45,25,19,6,0,Clearance,20795.5,0,0,20795.5
+Adaptive,12,Satin blouse,Gurugram,18,0,0,0,4,6,10,30,7,7,0,11,Clearance,9751,44,1254,10961
+Adaptive,12,Satin blouse,Noida,12,0,0,0,3,5,8,30,6,6,0,6,Clearance,8358,24,684,9018
+Adaptive,12,Satin blouse,Rajouri,18,0,0,0,2,4,8,45,6,6,0,12,Mark down,6567,48,1368,7887
+Adaptive,12,City dress,Saket,12,0,0,0,9,15,20,0,10,10,0,2,Run out,34900,8,417,35309
+Adaptive,12,City dress,Gurugram,10,0,0,0,11,14,23,0,17,10,7,0,Run out,34900,0,0,34900
+Adaptive,12,City dress,Noida,7,0,0,0,4,7,12,0,2,2,0,5,Run out,6980,20,1042.5,8002.5
+Adaptive,12,City dress,Rajouri,17,0,0,0,8,13,16,15,12,12,0,5,Mark down,35598,20,1042.5,36620.5
+Adaptive,12,Slip dress,Saket,23,0,0,0,4,8,12,30,2,2,0,21,Clearance,3906,84,3528,7350
+Adaptive,12,Slip dress,Gurugram,23,0,0,0,1,3,7,45,14,14,0,9,Clearance,21483,36,1512,22959
+Adaptive,12,Slip dress,Noida,18,0,0,0,2,5,8,45,9,9,0,9,Mark down,13810.5,36,1512,15286.5
+Adaptive,12,Slip dress,Rajouri,32,0,0,0,4,5,8,45,12,12,0,20,Clearance,18414,80,3360,21694
+Seasonal,1,Box tee,Saket,484,0,484,1,0,0,0,0,27,27,0,457,Launch,34830,214788,0,-179958
+Seasonal,1,Box tee,Gurugram,346,0,346,1,0,0,0,0,18,18,0,328,Launch,23220,153552,0,-130332
+Seasonal,1,Box tee,Noida,293,0,293,1,0,0,0,0,17,17,0,276,Launch,21930,130024,0,-108094
+Seasonal,1,Box tee,Rajouri,304,0,304,1,0,0,0,0,12,12,0,292,Launch,15480,134928,0,-119448
+Seasonal,1,Rib tank,Saket,277,0,277,1,0,0,0,0,11,11,0,266,Launch,10890,95244,0,-84354
+Seasonal,1,Rib tank,Gurugram,191,0,191,1,0,0,0,0,10,10,0,181,Launch,9900,65664,0,-55764
+Seasonal,1,Rib tank,Noida,206,0,206,1,0,0,0,0,8,8,0,198,Launch,7920,70832,0,-62912
+Seasonal,1,Rib tank,Rajouri,180,0,180,1,0,0,0,0,8,8,0,172,Launch,7920,61888,0,-53968
+Seasonal,1,Wide jean,Saket,230,0,230,1,0,0,0,0,24,24,0,206,Launch,71760,272224,0,-200464
+Seasonal,1,Wide jean,Gurugram,194,0,194,1,0,0,0,0,18,18,0,176,Launch,53820,229624,0,-175804
+Seasonal,1,Wide jean,Noida,217,0,217,1,0,0,0,0,15,15,0,202,Launch,44850,256868,0,-212018
+Seasonal,1,Wide jean,Rajouri,152,0,152,1,0,0,0,0,9,9,0,143,Launch,26910,179932,0,-153022
+Seasonal,1,Cargo pant,Saket,179,0,179,1,0,0,0,0,11,11,0,168,Launch,28490,186832,0,-158342
+Seasonal,1,Cargo pant,Gurugram,192,0,192,1,0,0,0,0,8,8,0,184,Launch,20720,200416,0,-179696
+Seasonal,1,Cargo pant,Noida,180,0,180,1,0,0,0,0,9,9,0,171,Launch,23310,187884,0,-164574
+Seasonal,1,Cargo pant,Rajouri,114,0,114,1,0,0,0,0,7,7,0,107,Launch,18130,118988,0,-100858
+Seasonal,1,Linen shirt,Saket,223,0,223,1,0,0,0,0,6,6,0,217,Launch,13740,198223,0,-184483
+Seasonal,1,Linen shirt,Gurugram,248,0,248,1,0,0,0,0,21,21,0,227,Launch,48090,220388,0,-172298
+Seasonal,1,Linen shirt,Noida,186,0,186,1,0,0,0,0,11,11,0,175,Launch,25190,165310,0,-140120
+Seasonal,1,Linen shirt,Rajouri,136,0,136,1,0,0,0,0,5,5,0,131,Launch,11450,120884,0,-109434
+Seasonal,1,Satin blouse,Saket,202,0,202,1,0,0,0,0,23,23,0,179,Launch,45770,154236,0,-108466
+Seasonal,1,Satin blouse,Gurugram,189,0,189,1,0,0,0,0,9,9,0,180,Launch,17910,144360,0,-126450
+Seasonal,1,Satin blouse,Noida,129,0,129,1,0,0,0,0,8,8,0,121,Launch,15920,98524,0,-82604
+Seasonal,1,Satin blouse,Rajouri,122,0,122,1,0,0,0,0,3,3,0,119,Launch,5970,93196,0,-87226
+Seasonal,1,City dress,Saket,184,0,184,1,0,0,0,0,15,15,0,169,Launch,52350,256436,0,-204086
+Seasonal,1,City dress,Gurugram,138,0,138,1,0,0,0,0,11,11,0,127,Launch,38390,192328,0,-153938
+Seasonal,1,City dress,Noida,108,0,108,1,0,0,0,0,7,7,0,101,Launch,24430,150524,0,-126094
+Seasonal,1,City dress,Rajouri,114,0,114,1,0,0,0,0,11,11,0,103,Launch,38390,158872,0,-120482
+Seasonal,1,Slip dress,Saket,193,0,193,1,0,0,0,0,10,10,0,183,Launch,27900,216892,0,-188992
+Seasonal,1,Slip dress,Gurugram,131,0,131,1,0,0,0,0,13,13,0,118,Launch,36270,147192,0,-110922
+Seasonal,1,Slip dress,Noida,134,0,134,1,0,0,0,0,10,10,0,124,Launch,27900,150576,0,-122676
+Seasonal,1,Slip dress,Rajouri,124,0,124,1,0,0,0,0,22,22,0,102,Launch,61380,139288,0,-77908
+Seasonal,2,Box tee,Saket,457,0,0,0,0,0,0,0,19,19,0,438,Hold,24510,1752,0,22758
+Seasonal,2,Box tee,Gurugram,328,0,0,0,0,0,0,0,16,16,0,312,Hold,20640,1248,0,19392
+Seasonal,2,Box tee,Noida,276,0,0,0,0,0,0,0,15,15,0,261,Hold,19350,1044,0,18306
+Seasonal,2,Box tee,Rajouri,292,0,0,0,0,0,0,0,18,18,0,274,Hold,23220,1096,0,22124
+Seasonal,2,Rib tank,Saket,266,0,0,0,0,0,0,0,11,11,0,255,Hold,10890,1020,0,9870
+Seasonal,2,Rib tank,Gurugram,181,0,0,0,0,0,0,0,13,13,0,168,Hold,12870,672,0,12198
+Seasonal,2,Rib tank,Noida,198,0,0,0,0,0,0,0,9,9,0,189,Hold,8910,756,0,8154
+Seasonal,2,Rib tank,Rajouri,172,0,0,0,0,0,0,0,14,14,0,158,Hold,13860,632,0,13228
+Seasonal,2,Wide jean,Saket,206,0,0,0,0,0,0,0,20,20,0,186,Hold,59800,744,0,59056
+Seasonal,2,Wide jean,Gurugram,176,0,0,0,0,0,0,0,24,24,0,152,Hold,71760,608,0,71152
+Seasonal,2,Wide jean,Noida,202,0,0,0,0,0,0,0,12,12,0,190,Hold,35880,760,0,35120
+Seasonal,2,Wide jean,Rajouri,143,0,0,0,0,0,0,0,14,14,0,129,Hold,41860,516,0,41344
+Seasonal,2,Cargo pant,Saket,168,0,0,0,0,0,0,0,10,10,0,158,Hold,25900,632,0,25268
+Seasonal,2,Cargo pant,Gurugram,184,0,0,0,0,0,0,0,17,17,0,167,Hold,44030,668,0,43362
+Seasonal,2,Cargo pant,Noida,171,0,0,0,0,0,0,0,19,19,0,152,Hold,49210,608,0,48602
+Seasonal,2,Cargo pant,Rajouri,107,0,0,0,0,0,0,0,8,8,0,99,Hold,20720,396,0,20324
+Seasonal,2,Linen shirt,Saket,217,0,0,0,0,0,0,0,5,5,0,212,Hold,11450,848,0,10602
+Seasonal,2,Linen shirt,Gurugram,227,0,0,0,0,0,0,0,33,33,0,194,Hold,75570,776,0,74794
+Seasonal,2,Linen shirt,Noida,175,0,0,0,0,0,0,0,12,12,0,163,Hold,27480,652,0,26828
+Seasonal,2,Linen shirt,Rajouri,131,0,0,0,0,0,0,0,16,16,0,115,Hold,36640,460,0,36180
+Seasonal,2,Satin blouse,Saket,179,0,0,0,0,0,0,0,22,22,0,157,Hold,43780,628,0,43152
+Seasonal,2,Satin blouse,Gurugram,180,0,0,0,0,0,0,0,14,14,0,166,Hold,27860,664,0,27196
+Seasonal,2,Satin blouse,Noida,121,0,0,0,0,0,0,0,7,7,0,114,Hold,13930,456,0,13474
+Seasonal,2,Satin blouse,Rajouri,119,0,0,0,0,0,0,0,13,13,0,106,Hold,25870,424,0,25446
+Seasonal,2,City dress,Saket,169,0,0,0,0,0,0,0,13,13,0,156,Hold,45370,624,0,44746
+Seasonal,2,City dress,Gurugram,127,0,0,0,0,0,0,0,11,11,0,116,Hold,38390,464,0,37926
+Seasonal,2,City dress,Noida,101,0,0,0,0,0,0,0,7,7,0,94,Hold,24430,376,0,24054
+Seasonal,2,City dress,Rajouri,103,0,0,0,0,0,0,0,21,21,0,82,Hold,73290,328,0,72962
+Seasonal,2,Slip dress,Saket,183,0,0,0,0,0,0,0,12,12,0,171,Hold,33480,684,0,32796
+Seasonal,2,Slip dress,Gurugram,118,0,0,0,0,0,0,0,12,12,0,106,Hold,33480,424,0,33056
+Seasonal,2,Slip dress,Noida,124,0,0,0,0,0,0,0,17,17,0,107,Hold,47430,428,0,47002
+Seasonal,2,Slip dress,Rajouri,102,0,0,0,0,0,0,0,18,18,0,84,Hold,50220,336,0,49884
+Seasonal,3,Box tee,Saket,438,0,0,0,0,0,0,0,18,18,0,420,Hold,23220,1680,0,21540
+Seasonal,3,Box tee,Gurugram,312,0,0,0,0,0,0,0,21,21,0,291,Hold,27090,1164,0,25926
+Seasonal,3,Box tee,Noida,261,0,0,0,0,0,0,0,17,17,0,244,Hold,21930,976,0,20954
+Seasonal,3,Box tee,Rajouri,274,0,0,0,0,0,0,0,15,15,0,259,Hold,19350,1036,0,18314
+Seasonal,3,Rib tank,Saket,255,0,0,0,0,0,0,0,5,5,0,250,Hold,4950,1000,0,3950
+Seasonal,3,Rib tank,Gurugram,168,0,0,0,0,0,0,0,12,12,0,156,Hold,11880,624,0,11256
+Seasonal,3,Rib tank,Noida,189,0,0,0,0,0,0,0,8,8,0,181,Hold,7920,724,0,7196
+Seasonal,3,Rib tank,Rajouri,158,0,0,0,0,0,0,0,9,9,0,149,Hold,8910,596,0,8314
+Seasonal,3,Wide jean,Saket,186,0,0,0,0,0,0,0,17,17,0,169,Hold,50830,676,0,50154
+Seasonal,3,Wide jean,Gurugram,152,0,0,0,0,0,0,0,20,20,0,132,Hold,59800,528,0,59272
+Seasonal,3,Wide jean,Noida,190,0,0,0,0,0,0,0,18,18,0,172,Hold,53820,688,0,53132
+Seasonal,3,Wide jean,Rajouri,129,0,0,0,0,0,0,0,18,18,0,111,Hold,53820,444,0,53376
+Seasonal,3,Cargo pant,Saket,158,0,0,0,0,0,0,0,19,19,0,139,Hold,49210,556,0,48654
+Seasonal,3,Cargo pant,Gurugram,167,0,0,0,0,0,0,0,18,18,0,149,Hold,46620,596,0,46024
+Seasonal,3,Cargo pant,Noida,152,0,0,0,0,0,0,0,15,15,0,137,Hold,38850,548,0,38302
+Seasonal,3,Cargo pant,Rajouri,99,0,0,0,0,0,0,0,12,12,0,87,Hold,31080,348,0,30732
+Seasonal,3,Linen shirt,Saket,212,0,0,0,0,0,0,0,13,13,0,199,Hold,29770,796,0,28974
+Seasonal,3,Linen shirt,Gurugram,194,0,0,0,0,0,0,0,22,22,0,172,Hold,50380,688,0,49692
+Seasonal,3,Linen shirt,Noida,163,0,0,0,0,0,0,0,6,6,0,157,Hold,13740,628,0,13112
+Seasonal,3,Linen shirt,Rajouri,115,0,0,0,0,0,0,0,13,13,0,102,Hold,29770,408,0,29362
+Seasonal,3,Satin blouse,Saket,157,0,0,0,0,0,0,0,18,18,0,139,Hold,35820,556,0,35264
+Seasonal,3,Satin blouse,Gurugram,166,0,0,0,0,0,0,0,16,16,0,150,Hold,31840,600,0,31240
+Seasonal,3,Satin blouse,Noida,114,0,0,0,0,0,0,0,8,8,0,106,Hold,15920,424,0,15496
+Seasonal,3,Satin blouse,Rajouri,106,0,0,0,0,0,0,0,11,11,0,95,Hold,21890,380,0,21510
+Seasonal,3,City dress,Saket,156,0,0,0,0,0,0,0,13,13,0,143,Hold,45370,572,0,44798
+Seasonal,3,City dress,Gurugram,116,0,0,0,0,0,0,0,14,14,0,102,Hold,48860,408,0,48452
+Seasonal,3,City dress,Noida,94,0,0,0,0,0,0,0,12,12,0,82,Hold,41880,328,0,41552
+Seasonal,3,City dress,Rajouri,82,0,0,0,0,0,0,0,16,16,0,66,Hold,55840,264,0,55576
+Seasonal,3,Slip dress,Saket,171,0,0,0,0,0,0,0,21,21,0,150,Hold,58590,600,0,57990
+Seasonal,3,Slip dress,Gurugram,106,0,0,0,0,0,0,0,19,19,0,87,Hold,53010,348,0,52662
+Seasonal,3,Slip dress,Noida,107,0,0,0,0,0,0,0,11,11,0,96,Hold,30690,384,0,30306
+Seasonal,3,Slip dress,Rajouri,84,0,0,0,0,0,0,0,15,15,0,69,Hold,41850,276,0,41574
+Seasonal,4,Box tee,Saket,420,0,0,0,0,0,0,0,31,31,0,389,Hold,39990,1556,0,38434
+Seasonal,4,Box tee,Gurugram,291,0,0,0,0,0,0,0,28,28,0,263,Hold,36120,1052,0,35068
+Seasonal,4,Box tee,Noida,244,0,0,0,0,0,0,0,22,22,0,222,Hold,28380,888,0,27492
+Seasonal,4,Box tee,Rajouri,259,0,0,0,0,0,0,0,12,12,0,247,Hold,15480,988,0,14492
+Seasonal,4,Rib tank,Saket,250,0,0,0,0,0,0,0,8,8,0,242,Hold,7920,968,0,6952
+Seasonal,4,Rib tank,Gurugram,156,0,0,0,0,0,0,0,8,8,0,148,Hold,7920,592,0,7328
+Seasonal,4,Rib tank,Noida,181,0,0,0,0,0,0,0,7,7,0,174,Hold,6930,696,0,6234
+Seasonal,4,Rib tank,Rajouri,149,0,0,0,0,0,0,0,10,10,0,139,Hold,9900,556,0,9344
+Seasonal,4,Wide jean,Saket,169,0,0,0,0,0,0,0,30,30,0,139,Hold,89700,556,0,89144
+Seasonal,4,Wide jean,Gurugram,132,0,0,0,0,0,0,0,23,23,0,109,Hold,68770,436,0,68334
+Seasonal,4,Wide jean,Noida,172,0,0,0,0,0,0,0,29,29,0,143,Hold,86710,572,0,86138
+Seasonal,4,Wide jean,Rajouri,111,0,0,0,0,0,0,0,20,20,0,91,Hold,59800,364,0,59436
+Seasonal,4,Cargo pant,Saket,139,0,0,0,0,0,0,0,17,17,0,122,Hold,44030,488,0,43542
+Seasonal,4,Cargo pant,Gurugram,149,0,0,0,0,0,0,0,11,11,0,138,Hold,28490,552,0,27938
+Seasonal,4,Cargo pant,Noida,137,0,0,0,0,0,0,0,19,19,0,118,Hold,49210,472,0,48738
+Seasonal,4,Cargo pant,Rajouri,87,0,0,0,0,0,0,0,13,13,0,74,Hold,33670,296,0,33374
+Seasonal,4,Linen shirt,Saket,199,0,0,0,0,0,0,0,9,9,0,190,Hold,20610,760,0,19850
+Seasonal,4,Linen shirt,Gurugram,172,0,0,0,0,0,0,0,26,26,0,146,Hold,59540,584,0,58956
+Seasonal,4,Linen shirt,Noida,157,0,0,0,0,0,0,0,14,14,0,143,Hold,32060,572,0,31488
+Seasonal,4,Linen shirt,Rajouri,102,0,0,0,0,0,0,0,14,14,0,88,Hold,32060,352,0,31708
+Seasonal,4,Satin blouse,Saket,139,0,0,0,0,0,0,0,32,32,0,107,Hold,63680,428,0,63252
+Seasonal,4,Satin blouse,Gurugram,150,0,0,0,0,0,0,0,15,15,0,135,Hold,29850,540,0,29310
+Seasonal,4,Satin blouse,Noida,106,0,0,0,0,0,0,0,10,10,0,96,Hold,19900,384,0,19516
+Seasonal,4,Satin blouse,Rajouri,95,0,0,0,0,0,0,0,10,10,0,85,Hold,19900,340,0,19560
+Seasonal,4,City dress,Saket,143,0,0,0,0,0,0,0,14,14,0,129,Hold,48860,516,0,48344
+Seasonal,4,City dress,Gurugram,102,0,0,0,0,0,0,0,19,19,0,83,Hold,66310,332,0,65978
+Seasonal,4,City dress,Noida,82,0,0,0,0,0,0,0,13,13,0,69,Hold,45370,276,0,45094
+Seasonal,4,City dress,Rajouri,66,0,0,0,0,0,0,0,13,13,0,53,Hold,45370,212,0,45158
+Seasonal,4,Slip dress,Saket,150,0,0,0,0,0,0,0,18,18,0,132,Hold,50220,528,0,49692
+Seasonal,4,Slip dress,Gurugram,87,0,0,0,0,0,0,0,15,15,0,72,Hold,41850,288,0,41562
+Seasonal,4,Slip dress,Noida,96,0,0,0,0,0,0,0,13,13,0,83,Hold,36270,332,0,35938
+Seasonal,4,Slip dress,Rajouri,69,0,0,0,0,0,0,0,30,30,0,39,Hold,83700,156,0,83544
+Seasonal,5,Box tee,Saket,389,0,0,0,0,0,0,0,31,31,0,358,Hold,39990,1432,0,38558
+Seasonal,5,Box tee,Gurugram,263,0,0,0,0,0,0,0,26,26,0,237,Hold,33540,948,0,32592
+Seasonal,5,Box tee,Noida,222,0,0,0,0,0,0,0,28,28,0,194,Hold,36120,776,0,35344
+Seasonal,5,Box tee,Rajouri,247,0,0,0,0,0,0,0,25,25,0,222,Hold,32250,888,0,31362
+Seasonal,5,Rib tank,Saket,242,0,0,0,0,0,0,0,20,20,0,222,Hold,19800,888,0,18912
+Seasonal,5,Rib tank,Gurugram,148,0,0,0,0,0,0,0,15,15,0,133,Hold,14850,532,0,14318
+Seasonal,5,Rib tank,Noida,174,0,0,0,0,0,0,0,12,12,0,162,Hold,11880,648,0,11232
+Seasonal,5,Rib tank,Rajouri,139,0,0,0,0,0,0,0,15,15,0,124,Hold,14850,496,0,14354
+Seasonal,5,Wide jean,Saket,139,0,0,0,0,0,0,0,30,30,0,109,Hold,89700,436,0,89264
+Seasonal,5,Wide jean,Gurugram,109,0,0,0,0,0,0,0,22,22,0,87,Hold,65780,348,0,65432
+Seasonal,5,Wide jean,Noida,143,0,0,0,0,0,0,0,25,25,0,118,Hold,74750,472,0,74278
+Seasonal,5,Wide jean,Rajouri,91,0,0,0,0,0,0,0,6,6,0,85,Hold,17940,340,0,17600
+Seasonal,5,Cargo pant,Saket,122,0,0,0,0,0,0,0,25,25,0,97,Hold,64750,388,0,64362
+Seasonal,5,Cargo pant,Gurugram,138,0,0,0,0,0,0,0,16,16,0,122,Hold,41440,488,0,40952
+Seasonal,5,Cargo pant,Noida,118,0,0,0,0,0,0,0,20,20,0,98,Hold,51800,392,0,51408
+Seasonal,5,Cargo pant,Rajouri,74,0,0,0,0,0,0,0,13,13,0,61,Hold,33670,244,0,33426
+Seasonal,5,Linen shirt,Saket,190,0,0,0,0,0,0,0,13,13,0,177,Hold,29770,708,0,29062
+Seasonal,5,Linen shirt,Gurugram,146,0,0,0,0,0,0,0,15,15,0,131,Hold,34350,524,0,33826
+Seasonal,5,Linen shirt,Noida,143,0,0,0,0,0,0,0,6,6,0,137,Hold,13740,548,0,13192
+Seasonal,5,Linen shirt,Rajouri,88,0,0,0,0,0,0,0,13,13,0,75,Hold,29770,300,0,29470
+Seasonal,5,Satin blouse,Saket,107,0,0,0,0,0,0,0,3,3,0,104,Hold,5970,416,0,5554
+Seasonal,5,Satin blouse,Gurugram,135,0,0,0,0,0,0,0,4,4,0,131,Hold,7960,524,0,7436
+Seasonal,5,Satin blouse,Noida,96,0,0,0,0,0,0,0,0,0,0,96,Hold,0,384,0,-384
+Seasonal,5,Satin blouse,Rajouri,85,0,0,0,0,0,0,0,2,2,0,83,Hold,3980,332,0,3648
+Seasonal,5,City dress,Saket,129,0,0,0,0,0,0,0,11,11,0,118,Hold,38390,472,0,37918
+Seasonal,5,City dress,Gurugram,83,0,0,0,0,0,0,0,15,15,0,68,Hold,52350,272,0,52078
+Seasonal,5,City dress,Noida,69,0,0,0,0,0,0,0,7,7,0,62,Hold,24430,248,0,24182
+Seasonal,5,City dress,Rajouri,53,0,0,0,0,0,0,0,9,9,0,44,Hold,31410,176,0,31234
+Seasonal,5,Slip dress,Saket,132,0,0,0,0,0,0,0,17,17,0,115,Hold,47430,460,0,46970
+Seasonal,5,Slip dress,Gurugram,72,0,0,0,0,0,0,0,18,18,0,54,Hold,50220,216,0,50004
+Seasonal,5,Slip dress,Noida,83,0,0,0,0,0,0,0,14,14,0,69,Hold,39060,276,0,38784
+Seasonal,5,Slip dress,Rajouri,39,0,0,0,0,0,0,0,34,34,0,5,Hold,94860,20,0,94840
+Seasonal,6,Box tee,Saket,358,0,0,0,0,0,0,0,54,54,0,304,Hold,69660,1216,0,68444
+Seasonal,6,Box tee,Gurugram,237,0,0,0,0,0,0,0,47,47,0,190,Hold,60630,760,0,59870
+Seasonal,6,Box tee,Noida,194,0,0,0,0,0,0,0,23,23,0,171,Hold,29670,684,0,28986
+Seasonal,6,Box tee,Rajouri,222,0,0,0,0,0,0,0,17,17,0,205,Hold,21930,820,0,21110
+Seasonal,6,Rib tank,Saket,222,0,0,0,0,0,0,0,14,14,0,208,Hold,13860,832,0,13028
+Seasonal,6,Rib tank,Gurugram,133,0,0,0,0,0,0,0,13,13,0,120,Hold,12870,480,0,12390
+Seasonal,6,Rib tank,Noida,162,0,0,0,0,0,0,0,10,10,0,152,Hold,9900,608,0,9292
+Seasonal,6,Rib tank,Rajouri,124,0,0,0,0,0,0,0,13,13,0,111,Hold,12870,444,0,12426
+Seasonal,6,Wide jean,Saket,109,0,0,0,0,0,0,0,24,24,0,85,Hold,71760,340,0,71420
+Seasonal,6,Wide jean,Gurugram,87,0,0,0,0,0,0,0,33,33,0,54,Hold,98670,216,0,98454
+Seasonal,6,Wide jean,Noida,118,0,0,0,0,0,0,0,34,34,0,84,Hold,101660,336,0,101324
+Seasonal,6,Wide jean,Rajouri,85,0,0,0,0,0,0,0,31,31,0,54,Hold,92690,216,0,92474
+Seasonal,6,Cargo pant,Saket,97,0,0,0,0,0,0,0,25,25,0,72,Hold,64750,288,0,64462
+Seasonal,6,Cargo pant,Gurugram,122,0,0,0,0,0,0,0,35,35,0,87,Hold,90650,348,0,90302
+Seasonal,6,Cargo pant,Noida,98,0,0,0,0,0,0,0,20,20,0,78,Hold,51800,312,0,51488
+Seasonal,6,Cargo pant,Rajouri,61,0,0,0,0,0,0,0,15,15,0,46,Hold,38850,184,0,38666
+Seasonal,6,Linen shirt,Saket,177,0,0,0,0,0,0,0,6,6,0,171,Hold,13740,684,0,13056
+Seasonal,6,Linen shirt,Gurugram,131,0,0,0,0,0,0,0,20,20,0,111,Hold,45800,444,0,45356
+Seasonal,6,Linen shirt,Noida,137,0,0,0,0,0,0,0,10,10,0,127,Hold,22900,508,0,22392
+Seasonal,6,Linen shirt,Rajouri,75,0,0,0,0,0,0,0,15,15,0,60,Hold,34350,240,0,34110
+Seasonal,6,Satin blouse,Saket,104,0,0,0,0,0,0,0,5,5,0,99,Hold,9950,396,0,9554
+Seasonal,6,Satin blouse,Gurugram,131,0,0,0,0,0,0,0,6,6,0,125,Hold,11940,500,0,11440
+Seasonal,6,Satin blouse,Noida,96,0,0,0,0,0,0,0,3,3,0,93,Hold,5970,372,0,5598
+Seasonal,6,Satin blouse,Rajouri,83,0,0,0,0,0,0,0,3,3,0,80,Hold,5970,320,0,5650
+Seasonal,6,City dress,Saket,118,0,0,0,0,0,0,0,9,9,0,109,Hold,31410,436,0,30974
+Seasonal,6,City dress,Gurugram,68,0,0,0,0,0,0,0,21,21,0,47,Hold,73290,188,0,73102
+Seasonal,6,City dress,Noida,62,0,0,0,0,0,0,0,6,6,0,56,Hold,20940,224,0,20716
+Seasonal,6,City dress,Rajouri,44,0,0,0,0,0,0,0,21,21,0,23,Hold,73290,92,0,73198
+Seasonal,6,Slip dress,Saket,115,0,0,0,0,0,0,0,19,19,0,96,Hold,53010,384,0,52626
+Seasonal,6,Slip dress,Gurugram,54,0,0,0,0,0,0,0,26,26,0,28,Hold,72540,112,0,72428
+Seasonal,6,Slip dress,Noida,69,0,0,0,0,0,0,0,16,16,0,53,Hold,44640,212,0,44428
+Seasonal,6,Slip dress,Rajouri,5,0,0,0,0,0,0,0,25,5,20,0,Hold,13950,0,0,13950
+Seasonal,7,Box tee,Saket,304,0,0,0,0,0,0,0,34,34,0,270,Hold,43860,1080,0,42780
+Seasonal,7,Box tee,Gurugram,190,0,0,0,0,0,0,0,27,27,0,163,Hold,34830,652,0,34178
+Seasonal,7,Box tee,Noida,171,0,0,0,0,0,0,0,33,33,0,138,Hold,42570,552,0,42018
+Seasonal,7,Box tee,Rajouri,205,0,0,0,0,0,0,0,17,17,0,188,Hold,21930,752,0,21178
+Seasonal,7,Rib tank,Saket,208,0,0,0,0,0,0,0,18,18,0,190,Hold,17820,760,0,17060
+Seasonal,7,Rib tank,Gurugram,120,0,0,0,0,0,0,0,18,18,0,102,Hold,17820,408,0,17412
+Seasonal,7,Rib tank,Noida,152,0,0,0,0,0,0,0,11,11,0,141,Hold,10890,564,0,10326
+Seasonal,7,Rib tank,Rajouri,111,0,0,0,0,0,0,0,20,20,0,91,Hold,19800,364,0,19436
+Seasonal,7,Wide jean,Saket,85,0,0,0,0,0,0,0,32,32,0,53,Hold,95680,212,0,95468
+Seasonal,7,Wide jean,Gurugram,54,0,0,0,0,0,0,0,37,37,0,17,Hold,110630,68,0,110562
+Seasonal,7,Wide jean,Noida,84,0,0,0,0,0,0,0,31,31,0,53,Hold,92690,212,0,92478
+Seasonal,7,Wide jean,Rajouri,54,0,0,0,0,0,0,0,20,20,0,34,Hold,59800,136,0,59664
+Seasonal,7,Cargo pant,Saket,72,0,0,0,0,0,0,0,28,28,0,44,Hold,72520,176,0,72344
+Seasonal,7,Cargo pant,Gurugram,87,0,0,0,0,0,0,0,23,23,0,64,Hold,59570,256,0,59314
+Seasonal,7,Cargo pant,Noida,78,0,0,0,0,0,0,0,21,21,0,57,Hold,54390,228,0,54162
+Seasonal,7,Cargo pant,Rajouri,46,0,0,0,0,0,0,0,12,12,0,34,Hold,31080,136,0,30944
+Seasonal,7,Linen shirt,Saket,171,0,0,0,0,0,0,0,5,5,0,166,Hold,11450,664,0,10786
+Seasonal,7,Linen shirt,Gurugram,111,0,0,0,0,0,0,0,14,14,0,97,Hold,32060,388,0,31672
+Seasonal,7,Linen shirt,Noida,127,0,0,0,0,0,0,0,8,8,0,119,Hold,18320,476,0,17844
+Seasonal,7,Linen shirt,Rajouri,60,0,0,0,0,0,0,0,11,11,0,49,Hold,25190,196,0,24994
+Seasonal,7,Satin blouse,Saket,99,0,0,0,0,0,0,0,7,7,0,92,Hold,13930,368,0,13562
+Seasonal,7,Satin blouse,Gurugram,125,0,0,0,0,0,0,0,5,5,0,120,Hold,9950,480,0,9470
+Seasonal,7,Satin blouse,Noida,93,0,0,0,0,0,0,0,1,1,0,92,Hold,1990,368,0,1622
+Seasonal,7,Satin blouse,Rajouri,80,0,0,0,0,0,0,0,2,2,0,78,Hold,3980,312,0,3668
+Seasonal,7,City dress,Saket,109,0,0,0,0,0,0,0,17,17,0,92,Hold,59330,368,0,58962
+Seasonal,7,City dress,Gurugram,47,0,0,0,0,0,0,0,15,15,0,32,Hold,52350,128,0,52222
+Seasonal,7,City dress,Noida,56,0,0,0,0,0,0,0,8,8,0,48,Hold,27920,192,0,27728
+Seasonal,7,City dress,Rajouri,23,0,0,0,0,0,0,0,18,18,0,5,Hold,62820,20,0,62800
+Seasonal,7,Slip dress,Saket,96,0,0,0,0,0,0,0,9,9,0,87,Hold,25110,348,0,24762
+Seasonal,7,Slip dress,Gurugram,28,0,0,0,0,0,0,0,13,13,0,15,Hold,36270,60,0,36210
+Seasonal,7,Slip dress,Noida,53,0,0,0,0,0,0,0,12,12,0,41,Hold,33480,164,0,33316
+Seasonal,7,Slip dress,Rajouri,0,0,0,0,0,0,0,0,22,0,22,0,Hold,0,0,0,0
+Seasonal,8,Box tee,Saket,270,0,0,0,0,0,0,0,33,33,0,237,Hold,42570,948,0,41622
+Seasonal,8,Box tee,Gurugram,163,0,0,0,0,0,0,0,32,32,0,131,Hold,41280,524,0,40756
+Seasonal,8,Box tee,Noida,138,0,0,0,0,0,0,0,26,26,0,112,Hold,33540,448,0,33092
+Seasonal,8,Box tee,Rajouri,188,0,0,0,0,0,0,0,40,40,0,148,Hold,51600,592,0,51008
+Seasonal,8,Rib tank,Saket,190,0,0,0,0,0,0,0,14,14,0,176,Hold,13860,704,0,13156
+Seasonal,8,Rib tank,Gurugram,102,0,0,0,0,0,0,0,9,9,0,93,Hold,8910,372,0,8538
+Seasonal,8,Rib tank,Noida,141,0,0,0,0,0,0,0,4,4,0,137,Hold,3960,548,0,3412
+Seasonal,8,Rib tank,Rajouri,91,0,0,0,0,0,0,0,15,15,0,76,Hold,14850,304,0,14546
+Seasonal,8,Wide jean,Saket,53,0,0,0,0,0,0,0,32,32,0,21,Hold,95680,84,0,95596
+Seasonal,8,Wide jean,Gurugram,17,0,0,0,0,0,0,0,28,17,11,0,Hold,50830,0,0,50830
+Seasonal,8,Wide jean,Noida,53,0,0,0,0,0,0,0,22,22,0,31,Hold,65780,124,0,65656
+Seasonal,8,Wide jean,Rajouri,34,0,0,0,0,0,0,0,22,22,0,12,Hold,65780,48,0,65732
+Seasonal,8,Cargo pant,Saket,44,0,0,0,0,0,0,0,26,26,0,18,Hold,67340,72,0,67268
+Seasonal,8,Cargo pant,Gurugram,64,0,0,0,0,0,0,0,29,29,0,35,Hold,75110,140,0,74970
+Seasonal,8,Cargo pant,Noida,57,0,0,0,0,0,0,0,20,20,0,37,Hold,51800,148,0,51652
+Seasonal,8,Cargo pant,Rajouri,34,0,0,0,0,0,0,0,13,13,0,21,Hold,33670,84,0,33586
+Seasonal,8,Linen shirt,Saket,166,0,0,0,0,0,0,0,4,4,0,162,Hold,9160,648,0,8512
+Seasonal,8,Linen shirt,Gurugram,97,0,0,0,0,0,0,0,14,14,0,83,Hold,32060,332,0,31728
+Seasonal,8,Linen shirt,Noida,119,0,0,0,0,0,0,0,3,3,0,116,Hold,6870,464,0,6406
+Seasonal,8,Linen shirt,Rajouri,49,0,0,0,0,0,0,0,14,14,0,35,Hold,32060,140,0,31920
+Seasonal,8,Satin blouse,Saket,92,0,0,0,0,0,0,0,1,1,0,91,Hold,1990,364,0,1626
+Seasonal,8,Satin blouse,Gurugram,120,0,0,0,0,0,0,0,3,3,0,117,Hold,5970,468,0,5502
+Seasonal,8,Satin blouse,Noida,92,0,0,0,0,0,0,0,4,4,0,88,Hold,7960,352,0,7608
+Seasonal,8,Satin blouse,Rajouri,78,0,0,0,0,0,0,0,6,6,0,72,Hold,11940,288,0,11652
+Seasonal,8,City dress,Saket,92,0,0,0,0,0,0,0,9,9,0,83,Hold,31410,332,0,31078
+Seasonal,8,City dress,Gurugram,32,0,0,0,0,0,0,0,13,13,0,19,Hold,45370,76,0,45294
+Seasonal,8,City dress,Noida,48,0,0,0,0,0,0,0,7,7,0,41,Hold,24430,164,0,24266
+Seasonal,8,City dress,Rajouri,5,0,0,0,0,0,0,0,17,5,12,0,Hold,17450,0,0,17450
+Seasonal,8,Slip dress,Saket,87,0,0,0,0,0,0,0,2,2,0,85,Hold,5580,340,0,5240
+Seasonal,8,Slip dress,Gurugram,15,0,0,0,0,0,0,0,0,0,0,15,Hold,0,60,0,-60
+Seasonal,8,Slip dress,Noida,41,0,0,0,0,0,0,0,0,0,0,41,Hold,0,164,0,-164
+Seasonal,8,Slip dress,Rajouri,0,0,0,0,0,0,0,0,3,0,3,0,Hold,0,0,0,0
+Seasonal,9,Box tee,Saket,237,0,0,0,0,0,0,15,42,42,0,195,Mark down,46053,780,0,45273
+Seasonal,9,Box tee,Gurugram,131,0,0,0,0,0,0,15,41,41,0,90,Mark down,44956.5,360,0,44596.5
+Seasonal,9,Box tee,Noida,112,0,0,0,0,0,0,15,32,32,0,80,Mark down,35088,320,0,34768
+Seasonal,9,Box tee,Rajouri,148,0,0,0,0,0,0,15,34,34,0,114,Mark down,37281,456,0,36825
+Seasonal,9,Rib tank,Saket,176,0,0,0,0,0,0,15,10,10,0,166,Mark down,8415,664,0,7751
+Seasonal,9,Rib tank,Gurugram,93,0,0,0,0,0,0,15,14,14,0,79,Mark down,11781,316,0,11465
+Seasonal,9,Rib tank,Noida,137,0,0,0,0,0,0,15,9,9,0,128,Mark down,7573.5,512,0,7061.5
+Seasonal,9,Rib tank,Rajouri,76,0,0,0,0,0,0,15,17,17,0,59,Mark down,14305.5,236,0,14069.5
+Seasonal,9,Wide jean,Saket,21,0,0,0,0,0,0,15,36,21,15,0,Mark down,53371.5,0,0,53371.5
+Seasonal,9,Wide jean,Gurugram,0,0,0,0,0,0,0,15,29,0,29,0,Mark down,0,0,0,0
+Seasonal,9,Wide jean,Noida,31,0,0,0,0,0,0,15,27,27,0,4,Mark down,68620.5,16,0,68604.5
+Seasonal,9,Wide jean,Rajouri,12,0,0,0,0,0,0,15,22,12,10,0,Mark down,30498,0,0,30498
+Seasonal,9,Cargo pant,Saket,18,0,0,0,0,0,0,15,21,18,3,0,Mark down,39627,0,0,39627
+Seasonal,9,Cargo pant,Gurugram,35,0,0,0,0,0,0,15,31,31,0,4,Mark down,68246.5,16,0,68230.5
+Seasonal,9,Cargo pant,Noida,37,0,0,0,0,0,0,15,22,22,0,15,Mark down,48433,60,0,48373
+Seasonal,9,Cargo pant,Rajouri,21,0,0,0,0,0,0,15,14,14,0,7,Mark down,30821,28,0,30793
+Seasonal,9,Linen shirt,Saket,162,0,0,0,0,0,0,15,13,13,0,149,Mark down,25304.5,596,0,24708.5
+Seasonal,9,Linen shirt,Gurugram,83,0,0,0,0,0,0,15,22,22,0,61,Mark down,42823,244,0,42579
+Seasonal,9,Linen shirt,Noida,116,0,0,0,0,0,0,15,7,7,0,109,Mark down,13625.5,436,0,13189.5
+Seasonal,9,Linen shirt,Rajouri,35,0,0,0,0,0,0,15,11,11,0,24,Mark down,21411.5,96,0,21315.5
+Seasonal,9,Satin blouse,Saket,91,0,0,0,0,0,0,15,3,3,0,88,Mark down,5074.5,352,0,4722.5
+Seasonal,9,Satin blouse,Gurugram,117,0,0,0,0,0,0,15,6,6,0,111,Mark down,10149,444,0,9705
+Seasonal,9,Satin blouse,Noida,88,0,0,0,0,0,0,15,6,6,0,82,Mark down,10149,328,0,9821
+Seasonal,9,Satin blouse,Rajouri,72,0,0,0,0,0,0,15,3,3,0,69,Mark down,5074.5,276,0,4798.5
+Seasonal,9,City dress,Saket,83,0,0,0,0,0,0,15,14,14,0,69,Mark down,41531,276,0,41255
+Seasonal,9,City dress,Gurugram,19,0,0,0,0,0,0,15,14,14,0,5,Mark down,41531,20,0,41511
+Seasonal,9,City dress,Noida,41,0,0,0,0,0,0,15,6,6,0,35,Mark down,17799,140,0,17659
+Seasonal,9,City dress,Rajouri,0,0,0,0,0,0,0,15,15,0,15,0,Mark down,0,0,0,0
+Seasonal,9,Slip dress,Saket,85,0,0,0,0,0,0,15,3,3,0,82,Mark down,7114.5,328,0,6786.5
+Seasonal,9,Slip dress,Gurugram,15,0,0,0,0,0,0,15,0,0,0,15,Mark down,0,60,0,-60
+Seasonal,9,Slip dress,Noida,41,0,0,0,0,0,0,15,4,4,0,37,Mark down,9486,148,0,9338
+Seasonal,9,Slip dress,Rajouri,0,0,0,0,0,0,0,15,4,0,4,0,Mark down,0,0,0,0
+Seasonal,10,Box tee,Saket,195,0,0,0,0,0,0,15,41,41,0,154,Clearance,44956.5,616,0,44340.5
+Seasonal,10,Box tee,Gurugram,90,0,0,0,0,0,0,15,28,28,0,62,Clearance,30702,248,0,30454
+Seasonal,10,Box tee,Noida,80,0,0,0,0,0,0,15,36,36,0,44,Clearance,39474,176,0,39298
+Seasonal,10,Box tee,Rajouri,114,0,0,0,0,0,0,15,21,21,0,93,Clearance,23026.5,372,0,22654.5
+Seasonal,10,Rib tank,Saket,166,0,0,0,0,0,0,15,5,5,0,161,Clearance,4207.5,644,0,3563.5
+Seasonal,10,Rib tank,Gurugram,79,0,0,0,0,0,0,15,4,4,0,75,Clearance,3366,300,0,3066
+Seasonal,10,Rib tank,Noida,128,0,0,0,0,0,0,15,10,10,0,118,Clearance,8415,472,0,7943
+Seasonal,10,Rib tank,Rajouri,59,0,0,0,0,0,0,15,11,11,0,48,Clearance,9256.5,192,0,9064.5
+Seasonal,10,Wide jean,Saket,0,0,0,0,0,0,0,15,44,0,44,0,Clearance,0,0,0,0
+Seasonal,10,Wide jean,Gurugram,0,0,0,0,0,0,0,15,27,0,27,0,Clearance,0,0,0,0
+Seasonal,10,Wide jean,Noida,4,0,0,0,0,0,0,15,28,4,24,0,Clearance,10166,0,0,10166
+Seasonal,10,Wide jean,Rajouri,0,0,0,0,0,0,0,15,21,0,21,0,Clearance,0,0,0,0
+Seasonal,10,Cargo pant,Saket,0,0,0,0,0,0,0,15,19,0,19,0,Clearance,0,0,0,0
+Seasonal,10,Cargo pant,Gurugram,4,0,0,0,0,0,0,15,25,4,21,0,Clearance,8806,0,0,8806
+Seasonal,10,Cargo pant,Noida,15,0,0,0,0,0,0,15,22,15,7,0,Clearance,33022.5,0,0,33022.5
+Seasonal,10,Cargo pant,Rajouri,7,0,0,0,0,0,0,15,19,7,12,0,Clearance,15410.5,0,0,15410.5
+Seasonal,10,Linen shirt,Saket,149,0,0,0,0,0,0,15,6,6,0,143,Clearance,11679,572,0,11107
+Seasonal,10,Linen shirt,Gurugram,61,0,0,0,0,0,0,15,17,17,0,44,Clearance,33090.5,176,0,32914.5
+Seasonal,10,Linen shirt,Noida,109,0,0,0,0,0,0,15,7,7,0,102,Clearance,13625.5,408,0,13217.5
+Seasonal,10,Linen shirt,Rajouri,24,0,0,0,0,0,0,15,5,5,0,19,Clearance,9732.5,76,0,9656.5
+Seasonal,10,Satin blouse,Saket,88,0,0,0,0,0,0,15,8,8,0,80,Clearance,13532,320,0,13212
+Seasonal,10,Satin blouse,Gurugram,111,0,0,0,0,0,0,15,1,1,0,110,Clearance,1691.5,440,0,1251.5
+Seasonal,10,Satin blouse,Noida,82,0,0,0,0,0,0,15,4,4,0,78,Clearance,6766,312,0,6454
+Seasonal,10,Satin blouse,Rajouri,69,0,0,0,0,0,0,15,1,1,0,68,Clearance,1691.5,272,0,1419.5
+Seasonal,10,City dress,Saket,69,0,0,0,0,0,0,15,15,15,0,54,Clearance,44497.5,216,0,44281.5
+Seasonal,10,City dress,Gurugram,5,0,0,0,0,0,0,15,17,5,12,0,Clearance,14832.5,0,0,14832.5
+Seasonal,10,City dress,Noida,35,0,0,0,0,0,0,15,3,3,0,32,Clearance,8899.5,128,0,8771.5
+Seasonal,10,City dress,Rajouri,0,0,0,0,0,0,0,15,10,0,10,0,Clearance,0,0,0,0
+Seasonal,10,Slip dress,Saket,82,0,0,0,0,0,0,15,3,3,0,79,Clearance,7114.5,316,0,6798.5
+Seasonal,10,Slip dress,Gurugram,15,0,0,0,0,0,0,15,2,2,0,13,Clearance,4743,52,0,4691
+Seasonal,10,Slip dress,Noida,37,0,0,0,0,0,0,15,2,2,0,35,Clearance,4743,140,0,4603
+Seasonal,10,Slip dress,Rajouri,0,0,0,0,0,0,0,15,1,0,1,0,Clearance,0,0,0,0
+Seasonal,11,Box tee,Saket,154,0,0,0,0,0,0,30,51,51,0,103,Mark down,46053,412,0,45641
+Seasonal,11,Box tee,Gurugram,62,0,0,0,0,0,0,30,35,35,0,27,Mark down,31605,108,0,31497
+Seasonal,11,Box tee,Noida,44,0,0,0,0,0,0,30,38,38,0,6,Mark down,34314,24,0,34290
+Seasonal,11,Box tee,Rajouri,93,0,0,0,0,0,0,30,27,27,0,66,Mark down,24381,264,0,24117
+Seasonal,11,Rib tank,Saket,161,0,0,0,0,0,0,30,1,1,0,160,Mark down,693,640,0,53
+Seasonal,11,Rib tank,Gurugram,75,0,0,0,0,0,0,30,0,0,0,75,Mark down,0,300,0,-300
+Seasonal,11,Rib tank,Noida,118,0,0,0,0,0,0,30,1,1,0,117,Mark down,693,468,0,225
+Seasonal,11,Rib tank,Rajouri,48,0,0,0,0,0,0,30,2,2,0,46,Mark down,1386,184,0,1202
+Seasonal,11,Wide jean,Saket,0,0,0,0,0,0,0,30,46,0,46,0,Mark down,0,0,0,0
+Seasonal,11,Wide jean,Gurugram,0,0,0,0,0,0,0,30,34,0,34,0,Mark down,0,0,0,0
+Seasonal,11,Wide jean,Noida,0,0,0,0,0,0,0,30,43,0,43,0,Mark down,0,0,0,0
+Seasonal,11,Wide jean,Rajouri,0,0,0,0,0,0,0,30,36,0,36,0,Mark down,0,0,0,0
+Seasonal,11,Cargo pant,Saket,0,0,0,0,0,0,0,30,37,0,37,0,Mark down,0,0,0,0
+Seasonal,11,Cargo pant,Gurugram,0,0,0,0,0,0,0,30,39,0,39,0,Mark down,0,0,0,0
+Seasonal,11,Cargo pant,Noida,0,0,0,0,0,0,0,30,41,0,41,0,Mark down,0,0,0,0
+Seasonal,11,Cargo pant,Rajouri,0,0,0,0,0,0,0,30,17,0,17,0,Mark down,0,0,0,0
+Seasonal,11,Linen shirt,Saket,143,0,0,0,0,0,0,30,2,2,0,141,Mark down,3206,564,0,2642
+Seasonal,11,Linen shirt,Gurugram,44,0,0,0,0,0,0,30,1,1,0,43,Mark down,1603,172,0,1431
+Seasonal,11,Linen shirt,Noida,102,0,0,0,0,0,0,30,2,2,0,100,Mark down,3206,400,0,2806
+Seasonal,11,Linen shirt,Rajouri,19,0,0,0,0,0,0,30,3,3,0,16,Mark down,4809,64,0,4745
+Seasonal,11,Satin blouse,Saket,80,0,0,0,0,0,0,30,7,7,0,73,Mark down,9751,292,0,9459
+Seasonal,11,Satin blouse,Gurugram,110,0,0,0,0,0,0,30,7,7,0,103,Mark down,9751,412,0,9339
+Seasonal,11,Satin blouse,Noida,78,0,0,0,0,0,0,30,4,4,0,74,Mark down,5572,296,0,5276
+Seasonal,11,Satin blouse,Rajouri,68,0,0,0,0,0,0,30,3,3,0,65,Mark down,4179,260,0,3919
+Seasonal,11,City dress,Saket,54,0,0,0,0,0,0,30,18,18,0,36,Mark down,43974,144,0,43830
+Seasonal,11,City dress,Gurugram,0,0,0,0,0,0,0,30,26,0,26,0,Mark down,0,0,0,0
+Seasonal,11,City dress,Noida,32,0,0,0,0,0,0,30,10,10,0,22,Mark down,24430,88,0,24342
+Seasonal,11,City dress,Rajouri,0,0,0,0,0,0,0,30,33,0,33,0,Mark down,0,0,0,0
+Seasonal,11,Slip dress,Saket,79,0,0,0,0,0,0,30,4,4,0,75,Mark down,7812,300,0,7512
+Seasonal,11,Slip dress,Gurugram,13,0,0,0,0,0,0,30,3,3,0,10,Mark down,5859,40,0,5819
+Seasonal,11,Slip dress,Noida,35,0,0,0,0,0,0,30,4,4,0,31,Mark down,7812,124,0,7688
+Seasonal,11,Slip dress,Rajouri,0,0,0,0,0,0,0,30,5,0,5,0,Mark down,0,0,0,0
+Seasonal,12,Box tee,Saket,103,0,0,0,0,0,0,30,49,49,0,54,Clearance,44247,216,3564,47595
+Seasonal,12,Box tee,Gurugram,27,0,0,0,0,0,0,30,33,27,6,0,Clearance,24381,0,0,24381
+Seasonal,12,Box tee,Noida,6,0,0,0,0,0,0,30,23,6,17,0,Clearance,5418,0,0,5418
+Seasonal,12,Box tee,Rajouri,66,0,0,0,0,0,0,30,23,23,0,43,Clearance,20769,172,2838,23435
+Seasonal,12,Rib tank,Saket,160,0,0,0,0,0,0,30,2,2,0,158,Clearance,1386,632,8058,8812
+Seasonal,12,Rib tank,Gurugram,75,0,0,0,0,0,0,30,1,1,0,74,Clearance,693,296,3774,4171
+Seasonal,12,Rib tank,Noida,117,0,0,0,0,0,0,30,0,0,0,117,Clearance,0,468,5967,5499
+Seasonal,12,Rib tank,Rajouri,46,0,0,0,0,0,0,30,1,1,0,45,Clearance,693,180,2295,2808
+Seasonal,12,Wide jean,Saket,0,0,0,0,0,0,0,30,37,0,37,0,Clearance,0,0,0,0
+Seasonal,12,Wide jean,Gurugram,0,0,0,0,0,0,0,30,44,0,44,0,Clearance,0,0,0,0
+Seasonal,12,Wide jean,Noida,0,0,0,0,0,0,0,30,33,0,33,0,Clearance,0,0,0,0
+Seasonal,12,Wide jean,Rajouri,0,0,0,0,0,0,0,30,35,0,35,0,Clearance,0,0,0,0
+Seasonal,12,Cargo pant,Saket,0,0,0,0,0,0,0,30,3,0,3,0,Clearance,0,0,0,0
+Seasonal,12,Cargo pant,Gurugram,0,0,0,0,0,0,0,30,5,0,5,0,Clearance,0,0,0,0
+Seasonal,12,Cargo pant,Noida,0,0,0,0,0,0,0,30,8,0,8,0,Clearance,0,0,0,0
+Seasonal,12,Cargo pant,Rajouri,0,0,0,0,0,0,0,30,6,0,6,0,Clearance,0,0,0,0
+Seasonal,12,Linen shirt,Saket,141,0,0,0,0,0,0,30,1,1,0,140,Clearance,1603,560,18585,19628
+Seasonal,12,Linen shirt,Gurugram,43,0,0,0,0,0,0,30,2,2,0,41,Clearance,3206,164,5442.75,8484.75
+Seasonal,12,Linen shirt,Noida,100,0,0,0,0,0,0,30,0,0,0,100,Clearance,0,400,13275,12875
+Seasonal,12,Linen shirt,Rajouri,16,0,0,0,0,0,0,30,4,4,0,12,Clearance,6412,48,1593,7957
+Seasonal,12,Satin blouse,Saket,73,0,0,0,0,0,0,30,11,11,0,62,Clearance,15323,248,7068,22143
+Seasonal,12,Satin blouse,Gurugram,103,0,0,0,0,0,0,30,7,7,0,96,Clearance,9751,384,10944,20311
+Seasonal,12,Satin blouse,Noida,74,0,0,0,0,0,0,30,6,6,0,68,Clearance,8358,272,7752,15838
+Seasonal,12,Satin blouse,Rajouri,65,0,0,0,0,0,0,30,5,5,0,60,Clearance,6965,240,6840,13565
+Seasonal,12,City dress,Saket,36,0,0,0,0,0,0,30,21,21,0,15,Clearance,51303,60,3127.5,54370.5
+Seasonal,12,City dress,Gurugram,0,0,0,0,0,0,0,30,30,0,30,0,Clearance,0,0,0,0
+Seasonal,12,City dress,Noida,22,0,0,0,0,0,0,30,7,7,0,15,Clearance,17101,60,3127.5,20168.5
+Seasonal,12,City dress,Rajouri,0,0,0,0,0,0,0,30,31,0,31,0,Clearance,0,0,0,0
+Seasonal,12,Slip dress,Saket,75,0,0,0,0,0,0,30,1,1,0,74,Clearance,1953,296,12432,14089
+Seasonal,12,Slip dress,Gurugram,10,0,0,0,0,0,0,30,10,10,0,0,Clearance,19530,0,0,19530
+Seasonal,12,Slip dress,Noida,31,0,0,0,0,0,0,30,6,6,0,25,Clearance,11718,100,4200,15818
+Seasonal,12,Slip dress,Rajouri,0,0,0,0,0,0,0,30,8,0,8,0,Clearance,0,0,0,0
+Reactive,1,Box tee,Saket,123,0,123,1,0,123,0,0,27,27,0,96,Launch,34830,54504,0,-19674
+Reactive,1,Box tee,Gurugram,88,0,88,1,0,88,0,0,18,18,0,70,Launch,23220,39000,0,-15780
+Reactive,1,Box tee,Noida,75,0,75,1,0,75,0,0,17,17,0,58,Launch,21930,33232,0,-11302
+Reactive,1,Box tee,Rajouri,77,0,77,1,0,77,0,0,12,12,0,65,Launch,15480,34140,0,-18660
+Reactive,1,Rib tank,Saket,98,0,98,1,0,98,0,0,11,11,0,87,Launch,10890,33668,0,-22778
+Reactive,1,Rib tank,Gurugram,68,0,68,1,0,68,0,0,10,10,0,58,Launch,9900,23352,0,-13452
+Reactive,1,Rib tank,Noida,73,0,73,1,0,73,0,0,8,8,0,65,Launch,7920,25080,0,-17160
+Reactive,1,Rib tank,Rajouri,64,0,64,1,0,64,0,0,8,8,0,56,Launch,7920,21984,0,-14064
+Reactive,1,Wide jean,Saket,51,0,51,1,0,51,0,0,24,24,0,27,Launch,71760,60288,0,11472
+Reactive,1,Wide jean,Gurugram,43,0,43,1,0,43,0,0,18,18,0,25,Launch,53820,50840,0,2980
+Reactive,1,Wide jean,Noida,48,0,48,1,0,48,0,0,15,15,0,33,Launch,44850,56772,0,-11922
+Reactive,1,Wide jean,Rajouri,34,0,34,1,0,34,0,0,9,9,0,25,Launch,26910,40220,0,-13310
+Reactive,1,Cargo pant,Saket,49,0,49,1,0,49,0,0,11,11,0,38,Launch,28490,51112,0,-22622
+Reactive,1,Cargo pant,Gurugram,53,0,53,1,0,53,0,0,8,8,0,45,Launch,20720,55300,0,-34580
+Reactive,1,Cargo pant,Noida,49,0,49,1,0,49,0,0,9,9,0,40,Launch,23310,51120,0,-27810
+Reactive,1,Cargo pant,Rajouri,32,0,32,1,0,32,0,0,7,7,0,25,Launch,18130,33380,0,-15250
+Reactive,1,Linen shirt,Saket,67,0,67,1,0,67,0,0,6,6,0,61,Launch,13740,59539,0,-45799
+Reactive,1,Linen shirt,Gurugram,75,0,75,1,0,75,0,0,21,21,0,54,Launch,48090,66591,0,-18501
+Reactive,1,Linen shirt,Noida,56,0,56,1,0,56,0,0,11,11,0,45,Launch,25190,49740,0,-24550
+Reactive,1,Linen shirt,Rajouri,41,0,41,1,0,41,0,0,5,5,0,36,Launch,11450,36429,0,-24979
+Reactive,1,Satin blouse,Saket,56,0,56,1,0,56,0,0,23,23,0,33,Launch,45770,42692,0,3078
+Reactive,1,Satin blouse,Gurugram,52,0,52,1,0,52,0,0,9,9,0,43,Launch,17910,39692,0,-21782
+Reactive,1,Satin blouse,Noida,36,0,36,1,0,36,0,0,8,8,0,28,Launch,15920,27472,0,-11552
+Reactive,1,Satin blouse,Rajouri,34,0,34,1,0,34,0,0,3,3,0,31,Launch,5970,25964,0,-19994
+Reactive,1,City dress,Saket,52,0,52,1,0,52,0,0,15,15,0,37,Launch,52350,72428,0,-20078
+Reactive,1,City dress,Gurugram,39,0,39,1,0,39,0,0,11,11,0,28,Launch,38390,54322,0,-15932
+Reactive,1,City dress,Noida,31,0,31,1,0,31,0,0,7,7,0,24,Launch,24430,43186,0,-18756
+Reactive,1,City dress,Rajouri,33,0,33,1,0,33,0,0,11,11,0,22,Launch,38390,45958,0,-7568
+Reactive,1,Slip dress,Saket,66,0,66,1,0,66,0,0,10,10,0,56,Launch,27900,74144,0,-46244
+Reactive,1,Slip dress,Gurugram,45,0,45,1,0,45,0,0,13,13,0,32,Launch,36270,50528,0,-14258
+Reactive,1,Slip dress,Noida,46,0,46,1,0,46,0,0,10,10,0,36,Launch,27900,51664,0,-23764
+Reactive,1,Slip dress,Rajouri,43,0,43,1,0,43,0,0,22,22,0,21,Launch,61380,48244,0,13136
+Reactive,2,Box tee,Saket,96,0,0,0,0,94,0,0,19,19,0,77,Hold,24510,308,0,24202
+Reactive,2,Box tee,Gurugram,70,0,0,0,0,63,0,0,16,16,0,54,Hold,20640,216,0,20424
+Reactive,2,Box tee,Noida,58,0,1,4,0,59,0,0,15,15,0,43,Reorder,19350,664.8,0,18685.2
+Reactive,2,Box tee,Rajouri,65,0,0,0,0,42,0,0,18,18,0,47,Hold,23220,188,0,23032
+Reactive,2,Rib tank,Saket,87,0,0,0,0,38,0,0,11,11,0,76,Hold,10890,304,0,10586
+Reactive,2,Rib tank,Gurugram,58,0,0,0,0,35,0,0,13,13,0,45,Hold,12870,180,0,12690
+Reactive,2,Rib tank,Noida,65,0,0,0,0,28,0,0,9,9,0,56,Hold,8910,224,0,8686
+Reactive,2,Rib tank,Rajouri,56,0,0,0,0,28,0,0,14,14,0,42,Hold,13860,168,0,13692
+Reactive,2,Wide jean,Saket,27,0,56,4,0,83,0,0,20,20,0,7,Reorder,59800,74037.6,0,-14237.6
+Reactive,2,Wide jean,Gurugram,25,0,38,4,0,63,0,0,24,24,0,1,Reorder,71760,50224.8,0,21535.2
+Reactive,2,Wide jean,Noida,33,0,19,4,0,52,0,0,12,12,0,21,Reorder,35880,25194.4,0,10685.6
+Reactive,2,Wide jean,Rajouri,25,0,7,4,0,32,0,0,14,14,0,11,Reorder,41860,9295.2,0,32564.8
+Reactive,2,Cargo pant,Saket,38,0,0,0,0,38,0,0,10,10,0,28,Hold,25900,112,0,25788
+Reactive,2,Cargo pant,Gurugram,45,0,0,0,0,28,0,0,17,17,0,28,Hold,44030,112,0,43918
+Reactive,2,Cargo pant,Noida,40,0,0,0,0,32,0,0,19,19,0,21,Hold,49210,84,0,49126
+Reactive,2,Cargo pant,Rajouri,25,0,0,0,0,25,0,0,8,8,0,17,Hold,20720,68,0,20652
+Reactive,2,Linen shirt,Saket,61,0,0,0,0,21,0,0,5,5,0,56,Hold,11450,224,0,11226
+Reactive,2,Linen shirt,Gurugram,54,0,19,4,0,73,0,0,33,33,0,21,Reorder,75570,18916.8,0,56653.2
+Reactive,2,Linen shirt,Noida,45,0,0,0,0,38,0,0,12,12,0,33,Hold,27480,132,0,27348
+Reactive,2,Linen shirt,Rajouri,36,0,0,0,0,18,0,0,16,16,0,20,Hold,36640,80,0,36560
+Reactive,2,Satin blouse,Saket,33,0,47,4,0,80,0,0,22,22,0,11,Reorder,43780,40050.4,0,3729.6
+Reactive,2,Satin blouse,Gurugram,43,0,0,0,0,32,0,0,14,14,0,29,Hold,27860,116,0,27744
+Reactive,2,Satin blouse,Noida,28,0,0,0,0,28,0,0,7,7,0,21,Hold,13930,84,0,13846
+Reactive,2,Satin blouse,Rajouri,31,0,0,0,0,11,0,0,13,13,0,18,Hold,25870,72,0,25798
+Reactive,2,City dress,Saket,37,0,15,4,0,52,0,0,13,13,0,24,Reorder,45370,23448,0,21922
+Reactive,2,City dress,Gurugram,28,0,10,4,0,38,0,0,11,11,0,17,Reorder,38390,15636,0,22754
+Reactive,2,City dress,Noida,24,0,1,4,0,25,0,0,7,7,0,17,Reorder,24430,1624.8,0,22805.2
+Reactive,2,City dress,Rajouri,22,0,16,4,0,38,0,0,21,21,0,1,Reorder,73290,24912.8,0,48377.2
+Reactive,2,Slip dress,Saket,56,0,0,0,0,35,0,0,12,12,0,44,Hold,33480,176,0,33304
+Reactive,2,Slip dress,Gurugram,32,0,13,4,0,45,0,0,12,12,0,20,Reorder,33480,16387.2,0,17092.8
+Reactive,2,Slip dress,Noida,36,0,0,0,0,35,0,0,17,17,0,19,Hold,47430,76,0,47354
+Reactive,2,Slip dress,Rajouri,21,0,55,4,0,76,0,0,18,18,0,3,Reorder,50220,69004,0,-18784
+Reactive,3,Box tee,Saket,77,0,3,5,0,80,0,0,18,18,0,59,Reorder,23220,1714.4,0,21505.6
+Reactive,3,Box tee,Gurugram,54,0,5,5,0,59,0,0,21,21,0,33,Reorder,27090,2596,0,24494
+Reactive,3,Box tee,Noida,43,1,12,5,0,56,0,0,17,17,0,26,Reorder,21930,6017.6,0,15912.4
+Reactive,3,Box tee,Rajouri,47,0,5,5,0,52,0,0,15,15,0,32,Reorder,19350,2592,0,16758
+Reactive,3,Rib tank,Saket,76,0,0,0,0,38,0,0,5,5,0,71,Hold,4950,284,0,4666
+Reactive,3,Rib tank,Gurugram,45,0,0,0,0,40,0,0,12,12,0,33,Hold,11880,132,0,11748
+Reactive,3,Rib tank,Noida,56,0,0,0,0,30,0,0,8,8,0,48,Hold,7920,192,0,7728
+Reactive,3,Rib tank,Rajouri,42,0,0,0,0,38,0,0,9,9,0,33,Hold,8910,132,0,8778
+Reactive,3,Wide jean,Saket,7,56,13,5,0,76,0,0,17,7,10,0,Reorder,20930,17180.8,0,3749.2
+Reactive,3,Wide jean,Gurugram,1,38,34,5,0,73,0,0,20,1,19,0,Reorder,2990,44934.4,0,-41944.4
+Reactive,3,Wide jean,Noida,21,19,7,5,0,47,0,0,18,18,0,3,Reorder,53820,9263.2,0,44556.8
+Reactive,3,Wide jean,Rajouri,11,7,22,5,0,40,0,0,18,11,7,0,Reorder,32890,29075.2,0,3814.8
+Reactive,3,Cargo pant,Saket,28,0,9,5,0,37,0,0,19,19,0,9,Reorder,49210,10519.2,0,38690.8
+Reactive,3,Cargo pant,Gurugram,28,0,16,5,0,44,0,0,18,18,0,10,Reorder,46620,18676.8,0,27943.2
+Reactive,3,Cargo pant,Noida,21,0,28,5,0,49,0,0,15,15,0,6,Reorder,38850,32638.4,0,6211.6
+Reactive,3,Cargo pant,Rajouri,17,0,9,5,0,26,0,0,12,12,0,5,Reorder,31080,10503.2,0,20576.8
+Reactive,3,Linen shirt,Saket,56,0,0,0,0,19,0,0,13,13,0,43,Hold,29770,172,0,29598
+Reactive,3,Linen shirt,Gurugram,21,19,54,5,0,94,0,0,22,21,1,0,Reorder,48090,53524.8,0,-5434.8
+Reactive,3,Linen shirt,Noida,33,0,7,5,0,40,0,0,6,6,0,27,Reorder,13740,7046.4,0,6693.6
+Reactive,3,Linen shirt,Rajouri,20,0,17,5,0,37,0,0,13,13,0,7,Reorder,29770,16878.4,0,12891.6
+Reactive,3,Satin blouse,Saket,11,47,20,5,0,78,0,0,18,11,7,0,Reorder,21890,17024,0,4866
+Reactive,3,Satin blouse,Gurugram,29,0,11,5,0,40,0,0,16,16,0,13,Reorder,31840,9415.2,0,22424.8
+Reactive,3,Satin blouse,Noida,21,0,5,5,0,26,0,0,8,8,0,13,Reorder,15920,4308,0,11612
+Reactive,3,Satin blouse,Rajouri,18,0,10,5,0,28,0,0,11,11,0,7,Reorder,21890,8540,0,13350
+Reactive,3,City dress,Saket,24,15,10,5,0,49,0,0,13,13,0,11,Reorder,45370,15612,0,29758
+Reactive,3,City dress,Gurugram,17,10,11,5,0,38,0,0,14,14,0,3,Reorder,48860,17136.8,0,31723.2
+Reactive,3,City dress,Noida,17,1,7,5,0,25,0,0,12,12,0,5,Reorder,41880,10917.6,0,30962.4
+Reactive,3,City dress,Rajouri,1,16,39,5,0,56,0,0,16,1,15,0,Reorder,3490,60715.2,0,-57225.2
+Reactive,3,Slip dress,Saket,44,0,0,0,0,38,0,0,21,21,0,23,Hold,58590,92,0,58498
+Reactive,3,Slip dress,Gurugram,20,13,11,5,0,44,0,0,19,19,0,1,Reorder,53010,13802.4,0,39207.6
+Reactive,3,Slip dress,Noida,19,0,28,5,0,47,0,0,11,11,0,8,Reorder,30690,35155.2,0,-4465.2
+Reactive,3,Slip dress,Rajouri,3,55,11,5,0,69,0,0,15,3,12,0,Reorder,8370,13798.4,0,-5428.4
+Reactive,4,Box tee,Saket,59,3,12,6,0,74,0,0,31,31,0,28,Reorder,39990,6025.6,0,33964.4
+Reactive,4,Box tee,Gurugram,33,5,26,6,0,64,0,0,28,28,0,5,Reorder,36120,12832.8,0,23287.2
+Reactive,4,Box tee,Noida,27,12,18,6,0,57,0,0,22,22,0,5,Reorder,28380,8890.4,0,19489.6
+Reactive,4,Box tee,Rajouri,32,5,15,6,0,52,0,0,12,12,0,20,Reorder,15480,7472,0,8008
+Reactive,4,Rib tank,Saket,71,0,0,0,0,32,0,0,8,8,0,63,Hold,7920,252,0,7668
+Reactive,4,Rib tank,Gurugram,33,0,8,6,0,41,0,0,8,8,0,25,Reorder,7920,3146.4,0,4773.6
+Reactive,4,Rib tank,Noida,48,0,0,0,0,29,0,0,7,7,0,41,Hold,6930,164,0,6766
+Reactive,4,Rib tank,Rajouri,33,0,3,6,0,36,0,0,10,10,0,23,Reorder,9900,1234.4,0,8665.6
+Reactive,4,Wide jean,Saket,56,13,0,0,0,59,0,0,30,30,0,26,Hold,89700,104,0,89596
+Reactive,4,Wide jean,Gurugram,38,34,0,0,0,50,0,0,23,23,0,15,Hold,68770,60,0,68710
+Reactive,4,Wide jean,Noida,22,7,23,6,0,52,0,0,29,22,7,0,Reorder,65780,30396.8,0,35383.2
+Reactive,4,Wide jean,Rajouri,7,22,11,6,0,40,0,0,20,7,13,0,Reorder,20930,14537.6,0,6392.4
+Reactive,4,Cargo pant,Saket,9,9,28,6,0,46,0,0,17,9,8,0,Reorder,23310,32614.4,0,-9304.4
+Reactive,4,Cargo pant,Gurugram,10,16,24,6,0,50,0,0,11,10,1,0,Reorder,25900,27955.2,0,-2055.2
+Reactive,4,Cargo pant,Noida,6,28,16,6,0,50,0,0,19,6,13,0,Reorder,15540,18636.8,0,-3096.8
+Reactive,4,Cargo pant,Rajouri,5,9,18,6,0,32,0,0,13,5,8,0,Reorder,12950,20966.4,0,-8016.4
+Reactive,4,Linen shirt,Saket,43,0,0,0,0,28,0,0,9,9,0,34,Hold,20610,136,0,20474
+Reactive,4,Linen shirt,Gurugram,19,54,14,6,0,87,0,0,26,19,7,0,Reorder,43510,13876.8,0,29633.2
+Reactive,4,Linen shirt,Noida,27,7,0,0,0,34,0,0,14,14,0,13,Hold,32060,52,0,32008
+Reactive,4,Linen shirt,Rajouri,7,17,16,6,0,40,0,0,14,7,7,0,Reorder,16030,15859.2,0,170.8
+Reactive,4,Satin blouse,Saket,47,20,0,0,0,65,0,0,32,32,0,15,Hold,63680,60,0,63620
+Reactive,4,Satin blouse,Gurugram,13,11,21,6,0,45,0,0,15,13,2,0,Reorder,25870,17875.2,0,7994.8
+Reactive,4,Satin blouse,Noida,13,5,9,6,0,27,0,0,10,10,0,3,Reorder,19900,7672.8,0,12227.2
+Reactive,4,Satin blouse,Rajouri,7,10,15,6,0,32,0,0,10,7,3,0,Reorder,13930,12768,0,1162
+Reactive,4,City dress,Saket,26,10,12,6,0,48,0,0,14,14,0,12,Reorder,48860,18729.6,0,30130.4
+Reactive,4,City dress,Gurugram,13,11,18,6,0,42,0,0,19,13,6,0,Reorder,45370,28022.4,0,17347.6
+Reactive,4,City dress,Noida,6,7,17,6,0,30,0,0,13,6,7,0,Reorder,20940,26465.6,0,-5525.6
+Reactive,4,City dress,Rajouri,16,39,0,0,0,38,0,0,13,13,0,3,Hold,45370,12,0,45358
+Reactive,4,Slip dress,Saket,23,0,27,6,0,50,0,0,18,18,0,5,Reorder,50220,33888.8,0,16331.2
+Reactive,4,Slip dress,Gurugram,14,11,26,6,0,51,0,0,15,14,1,0,Reorder,39060,32614.4,0,6445.6
+Reactive,4,Slip dress,Noida,8,28,8,6,0,44,0,0,13,8,5,0,Reorder,22320,10035.2,0,12284.8
+Reactive,4,Slip dress,Rajouri,55,11,0,0,0,50,0,0,30,30,0,25,Hold,83700,100,0,83600
+Reactive,5,Box tee,Saket,31,12,36,7,0,79,0,0,31,31,0,0,Reorder,39990,17740.8,0,22249.2
+Reactive,5,Box tee,Gurugram,10,26,39,7,0,75,0,0,26,10,16,0,Reorder,12900,19219.2,0,-6319.2
+Reactive,5,Box tee,Noida,17,18,28,7,0,63,0,0,28,17,11,0,Reorder,21930,13798.4,0,8131.6
+Reactive,5,Box tee,Rajouri,25,15,12,7,0,52,0,0,25,25,0,0,Reorder,32250,5913.6,0,26336.4
+Reactive,5,Rib tank,Saket,63,0,0,0,0,28,0,0,20,20,0,43,Hold,19800,172,0,19628
+Reactive,5,Rib tank,Gurugram,25,8,5,7,0,38,0,0,15,15,0,10,Reorder,14850,1944,0,12906
+Reactive,5,Rib tank,Noida,41,0,0,0,0,28,0,0,12,12,0,29,Hold,11880,116,0,11764
+Reactive,5,Rib tank,Rajouri,23,3,12,7,0,38,0,0,15,15,0,8,Reorder,14850,4601.6,0,10248.4
+Reactive,5,Wide jean,Saket,39,0,27,7,0,66,0,0,30,30,0,9,Reorder,89700,35719.2,0,53980.8
+Reactive,5,Wide jean,Gurugram,49,0,7,7,0,56,0,0,22,22,0,27,Reorder,65780,9359.2,0,56420.8
+Reactive,5,Wide jean,Noida,7,23,30,7,0,60,0,0,25,7,18,0,Reorder,20930,39648,0,-18718
+Reactive,5,Wide jean,Rajouri,22,11,4,7,0,37,0,0,6,6,0,16,Reorder,17940,5350.4,0,12589.6
+Reactive,5,Cargo pant,Saket,9,28,7,7,0,44,0,0,25,9,16,0,Reorder,23310,8153.6,0,15156.4
+Reactive,5,Cargo pant,Gurugram,16,24,12,7,0,52,0,0,16,16,0,0,Reorder,41440,13977.6,0,27462.4
+Reactive,5,Cargo pant,Noida,28,16,2,7,0,46,0,0,20,20,0,8,Reorder,51800,2361.6,0,49438.4
+Reactive,5,Cargo pant,Rajouri,9,18,2,7,0,29,0,0,13,9,4,0,Reorder,23310,2329.6,0,20980.4
+Reactive,5,Linen shirt,Saket,34,0,0,0,0,32,0,0,13,13,0,21,Hold,29770,84,0,29686
+Reactive,5,Linen shirt,Gurugram,54,14,16,7,0,84,0,0,15,15,0,39,Reorder,34350,16015.2,0,18334.8
+Reactive,5,Linen shirt,Noida,20,0,17,7,0,37,0,0,6,6,0,14,Reorder,13740,16906.4,0,-3166.4
+Reactive,5,Linen shirt,Rajouri,17,16,9,7,0,42,0,0,13,13,0,4,Reorder,29770,8936.8,0,20833.2
+Reactive,5,Satin blouse,Saket,35,0,40,7,0,75,0,0,3,3,0,32,Reorder,5970,34176,0,-28206
+Reactive,5,Satin blouse,Gurugram,11,21,18,7,0,50,0,0,4,4,0,7,Reorder,7960,15349.6,0,-7389.6
+Reactive,5,Satin blouse,Noida,8,9,12,7,0,29,0,0,0,0,0,8,Reorder,0,10246.4,0,-10246.4
+Reactive,5,Satin blouse,Rajouri,10,15,11,7,0,36,0,0,2,2,0,8,Reorder,3980,9395.2,0,-5415.2
+Reactive,5,City dress,Saket,22,12,12,7,0,46,0,0,11,11,0,11,Reorder,38390,18725.6,0,19664.4
+Reactive,5,City dress,Gurugram,11,18,15,7,0,44,0,0,15,11,4,0,Reorder,38390,23352,0,15038
+Reactive,5,City dress,Noida,7,17,5,7,0,29,0,0,7,7,0,0,Reorder,24430,7784,0,16646
+Reactive,5,City dress,Rajouri,42,0,0,0,0,41,0,0,9,9,0,33,Hold,31410,132,0,31278
+Reactive,5,Slip dress,Saket,5,27,27,7,0,59,0,0,17,5,12,0,Reorder,13950,33868.8,0,-19918.8
+Reactive,5,Slip dress,Gurugram,11,26,15,7,0,52,0,0,18,11,7,0,Reorder,30690,18816,0,11874
+Reactive,5,Slip dress,Noida,28,8,6,7,0,42,0,0,14,14,0,14,Reorder,39060,7582.4,0,31477.6
+Reactive,5,Slip dress,Rajouri,36,0,23,7,0,59,0,0,34,34,0,2,Reorder,94860,28859.2,0,66000.8
+Reactive,6,Box tee,Saket,12,36,44,8,0,92,0,0,54,12,42,0,Reorder,15480,21683.2,0,-6203.2
+Reactive,6,Box tee,Gurugram,26,39,3,8,0,68,0,0,47,26,21,0,Reorder,33540,1478.4,0,32061.6
+Reactive,6,Box tee,Noida,18,28,19,8,0,65,0,0,23,18,5,0,Reorder,23220,9363.2,0,13856.8
+Reactive,6,Box tee,Rajouri,15,12,33,8,0,60,0,0,17,15,2,0,Reorder,19350,16262.4,0,3087.6
+Reactive,6,Rib tank,Saket,43,0,0,0,0,38,0,0,14,14,0,29,Hold,13860,116,0,13744
+Reactive,6,Rib tank,Gurugram,18,5,18,8,0,41,0,0,13,13,0,5,Reorder,12870,6874.4,0,5995.6
+Reactive,6,Rib tank,Noida,29,0,3,8,0,32,0,0,10,10,0,19,Reorder,9900,1218.4,0,8681.6
+Reactive,6,Rib tank,Rajouri,11,12,17,8,0,40,0,0,13,11,2,0,Reorder,10890,6473.6,0,4416.4
+Reactive,6,Wide jean,Saket,9,27,42,8,0,78,0,0,24,9,15,0,Reorder,26910,55507.2,0,-28597.2
+Reactive,6,Wide jean,Gurugram,27,7,19,8,0,53,0,0,33,27,6,0,Reorder,80730,25110.4,0,55619.6
+Reactive,6,Wide jean,Noida,23,30,2,8,0,55,0,0,34,23,11,0,Reorder,68770,2643.2,0,66126.8
+Reactive,6,Wide jean,Rajouri,27,4,0,0,0,28,0,0,31,27,4,0,Hold,80730,0,0,80730
+Reactive,6,Cargo pant,Saket,28,7,8,8,0,43,0,0,25,25,0,3,Reorder,64750,9330.4,0,55419.6
+Reactive,6,Cargo pant,Gurugram,24,12,15,8,0,51,0,0,35,24,11,0,Reorder,62160,17472,0,44688
+Reactive,6,Cargo pant,Noida,24,2,22,8,0,48,0,0,20,20,0,4,Reorder,51800,25641.6,0,26158.4
+Reactive,6,Cargo pant,Rajouri,18,2,10,8,0,30,0,0,15,15,0,3,Reorder,38850,11660,0,27190
+Reactive,6,Linen shirt,Saket,21,0,20,8,0,41,0,0,6,6,0,15,Reorder,13740,19884,0,-6144
+Reactive,6,Linen shirt,Gurugram,53,16,0,0,0,64,0,0,20,20,0,33,Hold,45800,132,0,45668
+Reactive,6,Linen shirt,Noida,14,17,0,0,0,30,0,0,10,10,0,4,Hold,22900,16,0,22884
+Reactive,6,Linen shirt,Rajouri,20,9,9,8,0,38,0,0,15,15,0,5,Reorder,34350,8940.8,0,25409.2
+Reactive,6,Satin blouse,Saket,32,40,0,0,0,53,0,0,5,5,0,27,Hold,9950,108,0,9842
+Reactive,6,Satin blouse,Gurugram,28,18,0,0,0,38,0,0,6,6,0,22,Hold,11940,88,0,11852
+Reactive,6,Satin blouse,Noida,17,12,0,0,0,21,0,0,3,3,0,14,Hold,5970,56,0,5914
+Reactive,6,Satin blouse,Rajouri,23,11,0,0,0,23,0,0,3,3,0,20,Hold,5970,80,0,5890
+Reactive,6,City dress,Saket,23,12,9,8,0,44,0,0,9,9,0,14,Reorder,31410,14067.2,0,17342.8
+Reactive,6,City dress,Gurugram,18,15,11,8,0,44,0,0,21,18,3,0,Reorder,62820,17124.8,0,45695.2
+Reactive,6,City dress,Noida,17,5,7,8,0,29,0,0,6,6,0,11,Reorder,20940,10941.6,0,9998.4
+Reactive,6,City dress,Rajouri,33,0,0,0,0,27,0,0,21,21,0,12,Hold,73290,48,0,73242
+Reactive,6,Slip dress,Saket,27,27,0,0,0,51,0,0,19,19,0,8,Hold,53010,32,0,52978
+Reactive,6,Slip dress,Gurugram,26,15,10,8,0,51,0,0,26,26,0,0,Reorder,72540,12544,0,59996
+Reactive,6,Slip dress,Noida,22,6,10,8,0,38,0,0,16,16,0,6,Reorder,44640,12568,0,32072
+Reactive,6,Slip dress,Rajouri,2,23,53,8,0,78,0,0,25,2,23,0,Reorder,5580,66483.2,0,-60903.2
+Reactive,7,Box tee,Saket,36,44,6,9,0,86,0,0,34,34,0,2,Reorder,43860,2964.8,0,40895.2
+Reactive,7,Box tee,Gurugram,39,3,32,9,0,74,0,0,27,27,0,12,Reorder,34830,15817.6,0,19012.4
+Reactive,7,Box tee,Noida,28,19,19,9,0,66,0,0,33,28,5,0,Reorder,36120,9363.2,0,26756.8
+Reactive,7,Box tee,Rajouri,12,33,15,9,0,60,0,0,17,12,5,0,Reorder,15480,7392,0,8088
+Reactive,7,Rib tank,Saket,29,0,20,9,0,49,0,0,18,18,0,11,Reorder,17820,7660,0,10160
+Reactive,7,Rib tank,Gurugram,10,18,14,9,0,42,0,0,18,10,8,0,Reorder,9900,5331.2,0,4568.8
+Reactive,7,Rib tank,Noida,19,3,12,9,0,34,0,0,11,11,0,8,Reorder,10890,4601.6,0,6288.4
+Reactive,7,Rib tank,Rajouri,12,17,13,9,0,42,0,0,20,12,8,0,Reorder,11880,4950.4,0,6929.6
+Reactive,7,Wide jean,Saket,27,42,11,9,0,80,0,0,32,27,5,0,Reorder,80730,14537.6,0,66192.4
+Reactive,7,Wide jean,Gurugram,7,19,57,9,0,83,0,0,37,7,30,0,Reorder,20930,75331.2,0,-54401.2
+Reactive,7,Wide jean,Noida,30,2,28,9,0,60,0,0,31,30,1,0,Reorder,89700,37004.8,0,52695.2
+Reactive,7,Wide jean,Rajouri,4,0,42,9,0,46,0,0,20,4,16,0,Reorder,11960,55507.2,0,-43547.2
+Reactive,7,Cargo pant,Saket,10,8,32,9,0,50,0,0,28,10,18,0,Reorder,25900,37273.6,0,-11373.6
+Reactive,7,Cargo pant,Gurugram,12,15,31,9,0,58,0,0,23,12,11,0,Reorder,31080,36108.8,0,-5028.8
+Reactive,7,Cargo pant,Noida,6,22,25,9,0,53,0,0,21,6,15,0,Reorder,15540,29120,0,-13580
+Reactive,7,Cargo pant,Rajouri,5,10,19,9,0,34,0,0,12,5,7,0,Reorder,12950,22131.2,0,-9181.2
+Reactive,7,Linen shirt,Saket,15,20,0,0,0,33,0,0,5,5,0,10,Hold,11450,40,0,11410
+Reactive,7,Linen shirt,Gurugram,49,0,14,9,0,63,0,0,14,14,0,35,Reorder,32060,14016.8,0,18043.2
+Reactive,7,Linen shirt,Noida,21,0,14,9,0,35,0,0,8,8,0,13,Reorder,18320,13928.8,0,4391.2
+Reactive,7,Linen shirt,Rajouri,14,9,18,9,0,41,0,0,11,11,0,3,Reorder,25190,17853.6,0,7336.4
+Reactive,7,Satin blouse,Saket,67,0,0,0,0,46,0,0,7,7,0,60,Hold,13930,240,0,13690
+Reactive,7,Satin blouse,Gurugram,40,0,0,0,0,27,0,0,5,5,0,35,Hold,9950,140,0,9810
+Reactive,7,Satin blouse,Noida,26,0,0,0,0,15,0,0,1,1,0,25,Hold,1990,100,0,1890
+Reactive,7,Satin blouse,Rajouri,31,0,0,0,0,14,0,0,2,2,0,29,Hold,3980,116,0,3864
+Reactive,7,City dress,Saket,26,9,5,9,0,40,0,0,17,17,0,9,Reorder,59330,7820,0,51510
+Reactive,7,City dress,Gurugram,15,11,23,9,0,49,0,0,15,15,0,0,Reorder,52350,35806.4,0,16543.6
+Reactive,7,City dress,Noida,16,7,0,0,0,22,0,0,8,8,0,8,Hold,27920,32,0,27888
+Reactive,7,City dress,Rajouri,12,0,38,9,0,50,0,0,16,12,4,0,Reorder,41880,59158.4,0,-17278.4
+Reactive,7,Slip dress,Saket,35,0,14,9,0,49,0,0,9,9,0,26,Reorder,25110,17665.6,0,7444.4
+Reactive,7,Slip dress,Gurugram,15,10,34,9,0,59,0,0,13,13,0,2,Reorder,36270,42657.6,0,-6387.6
+Reactive,7,Slip dress,Noida,12,10,22,9,0,44,0,0,12,12,0,0,Reorder,33480,27596.8,0,5883.2
+Reactive,7,Slip dress,Rajouri,23,53,0,0,0,76,0,0,22,22,0,1,Hold,61380,4,0,61376
+Reactive,8,Box tee,Saket,46,6,37,10,0,89,0,0,33,33,0,13,Reorder,42570,18285.6,0,24284.4
+Reactive,8,Box tee,Gurugram,15,32,26,10,0,73,0,0,32,15,17,0,Reorder,19350,12812.8,0,6537.2
+Reactive,8,Box tee,Noida,19,19,35,10,0,73,0,0,26,19,7,0,Reorder,24510,17248,0,7262
+Reactive,8,Box tee,Rajouri,33,15,12,10,0,60,0,0,40,33,7,0,Reorder,42570,5913.6,0,36656.4
+Reactive,8,Rib tank,Saket,11,20,29,10,0,60,0,0,14,11,3,0,Reorder,10890,11043.2,0,-153.2
+Reactive,8,Rib tank,Gurugram,18,14,12,10,0,44,0,0,9,9,0,9,Reorder,8910,4605.6,0,4304.4
+Reactive,8,Rib tank,Noida,11,12,15,10,0,38,0,0,4,4,0,7,Reorder,3960,5740,0,-1780
+Reactive,8,Rib tank,Rajouri,17,13,14,10,0,44,0,0,15,15,0,2,Reorder,14850,5339.2,0,9510.8
+Reactive,8,Wide jean,Saket,42,11,23,10,0,76,0,0,32,32,0,10,Reorder,95680,30436.8,0,65243.2
+Reactive,8,Wide jean,Gurugram,19,57,0,0,0,65,0,0,28,19,9,0,Hold,56810,0,0,56810
+Reactive,8,Wide jean,Noida,2,28,39,10,0,69,0,0,22,2,20,0,Reorder,5980,51542.4,0,-45562.4
+Reactive,8,Wide jean,Rajouri,0,42,1,10,0,43,0,0,22,0,22,0,Reorder,0,1321.6,0,-1321.6
+Reactive,8,Cargo pant,Saket,8,32,11,10,0,51,0,0,26,8,18,0,Reorder,20720,12812.8,0,7907.2
+Reactive,8,Cargo pant,Gurugram,15,31,14,10,0,60,0,0,29,15,14,0,Reorder,38850,16307.2,0,22542.8
+Reactive,8,Cargo pant,Noida,22,25,6,10,0,53,0,0,20,20,0,2,Reorder,51800,6996.8,0,44803.2
+Reactive,8,Cargo pant,Rajouri,10,19,5,10,0,34,0,0,14,10,4,0,Reorder,25900,5824,0,20076
+Reactive,8,Linen shirt,Saket,30,0,0,0,0,28,0,0,4,4,0,26,Hold,9160,104,0,9056
+Reactive,8,Linen shirt,Gurugram,35,14,8,10,0,57,0,0,14,14,0,21,Reorder,32060,8013.6,0,24046.4
+Reactive,8,Linen shirt,Noida,13,14,1,10,0,28,0,0,3,3,0,10,Reorder,6870,1031.2,0,5838.8
+Reactive,8,Linen shirt,Rajouri,12,18,15,10,0,45,0,0,14,12,2,0,Reorder,27480,14868,0,12612
+Reactive,8,Satin blouse,Saket,60,0,0,0,0,18,0,0,1,1,0,59,Hold,1990,236,0,1754
+Reactive,8,Satin blouse,Gurugram,35,0,0,0,0,18,0,0,3,3,0,32,Hold,5970,128,0,5842
+Reactive,8,Satin blouse,Noida,25,0,0,0,0,5,0,0,4,4,0,21,Hold,7960,84,0,7876
+Reactive,8,Satin blouse,Rajouri,29,0,0,0,0,9,0,0,6,6,0,23,Hold,11940,92,0,11848
+Reactive,8,City dress,Saket,18,5,20,10,0,43,0,0,9,9,0,9,Reorder,31410,31172,0,238
+Reactive,8,City dress,Gurugram,11,23,17,10,0,51,0,0,13,11,2,0,Reorder,38390,26465.6,0,11924.4
+Reactive,8,City dress,Noida,15,0,10,10,0,25,0,0,7,7,0,8,Reorder,24430,15600,0,8830
+Reactive,8,City dress,Rajouri,0,38,11,10,0,49,0,0,17,0,17,0,Reorder,0,17124.8,0,-17124.8
+Reactive,8,Slip dress,Saket,26,14,0,0,0,38,0,0,2,2,0,24,Hold,5580,96,0,5484
+Reactive,8,Slip dress,Gurugram,12,34,12,10,0,58,0,0,0,0,0,12,Reorder,0,15100.8,0,-15100.8
+Reactive,8,Slip dress,Noida,10,22,17,10,0,49,0,0,0,0,0,10,Reorder,0,21364.8,0,-21364.8
+Reactive,8,Slip dress,Rajouri,54,0,13,10,0,67,0,0,5,5,0,49,Reorder,13950,16503.2,0,-2553.2
+Reactive,9,Box tee,Saket,19,37,0,0,0,0,0,15,42,19,23,0,Mark down,20833.5,0,0,20833.5
+Reactive,9,Box tee,Gurugram,32,26,0,0,0,0,0,15,41,32,9,0,Mark down,35088,0,0,35088
+Reactive,9,Box tee,Noida,19,35,0,0,0,0,0,15,32,19,13,0,Mark down,20833.5,0,0,20833.5
+Reactive,9,Box tee,Rajouri,15,12,0,0,0,0,0,15,34,15,19,0,Mark down,16447.5,0,0,16447.5
+Reactive,9,Rib tank,Saket,20,29,0,0,0,0,0,15,10,10,0,10,Mark down,8415,40,0,8375
+Reactive,9,Rib tank,Gurugram,23,12,0,0,0,0,0,15,14,14,0,9,Mark down,11781,36,0,11745
+Reactive,9,Rib tank,Noida,19,15,0,0,0,0,0,15,9,9,0,10,Mark down,7573.5,40,0,7533.5
+Reactive,9,Rib tank,Rajouri,15,14,0,0,0,0,0,15,17,15,2,0,Mark down,12622.5,0,0,12622.5
+Reactive,9,Wide jean,Saket,21,23,0,0,0,0,0,15,36,21,15,0,Mark down,53371.5,0,0,53371.5
+Reactive,9,Wide jean,Gurugram,57,0,0,0,0,0,0,15,29,29,0,28,Mark down,73703.5,112,0,73591.5
+Reactive,9,Wide jean,Noida,28,39,0,0,0,0,0,15,27,27,0,1,Mark down,68620.5,4,0,68616.5
+Reactive,9,Wide jean,Rajouri,42,1,0,0,0,0,0,15,22,22,0,20,Mark down,55913,80,0,55833
+Reactive,9,Cargo pant,Saket,32,11,0,0,0,0,0,15,21,21,0,11,Mark down,46231.5,44,0,46187.5
+Reactive,9,Cargo pant,Gurugram,31,14,0,0,0,0,0,15,25,25,0,6,Mark down,55037.5,24,0,55013.5
+Reactive,9,Cargo pant,Noida,27,6,0,0,0,0,0,15,22,22,0,5,Mark down,48433,20,0,48413
+Reactive,9,Cargo pant,Rajouri,19,5,0,0,0,0,0,15,14,14,0,5,Mark down,30821,20,0,30801
+Reactive,9,Linen shirt,Saket,26,0,0,0,0,0,0,15,13,13,0,13,Mark down,25304.5,52,0,25252.5
+Reactive,9,Linen shirt,Gurugram,35,8,0,0,0,0,0,15,22,22,0,13,Mark down,42823,52,0,42771
+Reactive,9,Linen shirt,Noida,24,1,0,0,0,0,0,15,7,7,0,17,Mark down,13625.5,68,0,13557.5
+Reactive,9,Linen shirt,Rajouri,18,15,0,0,0,0,0,15,11,11,0,7,Mark down,21411.5,28,0,21383.5
+Reactive,9,Satin blouse,Saket,59,0,0,0,0,0,0,15,3,3,0,56,Mark down,5074.5,224,0,4850.5
+Reactive,9,Satin blouse,Gurugram,32,0,0,0,0,0,0,15,6,6,0,26,Mark down,10149,104,0,10045
+Reactive,9,Satin blouse,Noida,21,0,0,0,0,0,0,15,6,6,0,15,Mark down,10149,60,0,10089
+Reactive,9,Satin blouse,Rajouri,23,0,0,0,0,0,0,15,3,3,0,20,Mark down,5074.5,80,0,4994.5
+Reactive,9,City dress,Saket,14,20,0,0,0,0,0,15,14,14,0,0,Mark down,41531,0,0,41531
+Reactive,9,City dress,Gurugram,23,17,0,0,0,0,0,15,14,14,0,9,Mark down,41531,36,0,41495
+Reactive,9,City dress,Noida,8,10,0,0,0,0,0,15,6,6,0,2,Mark down,17799,8,0,17791
+Reactive,9,City dress,Rajouri,38,11,0,0,0,0,0,15,14,14,0,24,Mark down,41531,96,0,41435
+Reactive,9,Slip dress,Saket,38,0,0,0,0,0,0,15,3,3,0,35,Mark down,7114.5,140,0,6974.5
+Reactive,9,Slip dress,Gurugram,46,12,0,0,0,0,0,15,0,0,0,46,Mark down,0,184,0,-184
+Reactive,9,Slip dress,Noida,32,17,0,0,0,0,0,15,4,4,0,28,Mark down,9486,112,0,9374
+Reactive,9,Slip dress,Rajouri,49,13,0,0,0,0,0,15,2,2,0,47,Mark down,4743,188,0,4555
+Reactive,10,Box tee,Saket,37,0,0,0,0,0,0,15,41,37,4,0,Clearance,40570.5,0,0,40570.5
+Reactive,10,Box tee,Gurugram,26,0,0,0,0,0,0,15,28,26,2,0,Clearance,28509,0,0,28509
+Reactive,10,Box tee,Noida,35,0,0,0,0,0,0,15,36,35,1,0,Clearance,38377.5,0,0,38377.5
+Reactive,10,Box tee,Rajouri,12,0,0,0,0,0,0,15,21,12,9,0,Clearance,13158,0,0,13158
+Reactive,10,Rib tank,Saket,39,0,0,0,0,0,0,15,5,5,0,34,Clearance,4207.5,136,0,4071.5
+Reactive,10,Rib tank,Gurugram,21,0,0,0,0,0,0,15,4,4,0,17,Clearance,3366,68,0,3298
+Reactive,10,Rib tank,Noida,25,0,0,0,0,0,0,15,10,10,0,15,Clearance,8415,60,0,8355
+Reactive,10,Rib tank,Rajouri,14,0,0,0,0,0,0,15,11,11,0,3,Clearance,9256.5,12,0,9244.5
+Reactive,10,Wide jean,Saket,23,0,0,0,0,0,0,15,35,23,12,0,Clearance,58454.5,0,0,58454.5
+Reactive,10,Wide jean,Gurugram,28,0,0,0,0,0,0,15,27,27,0,1,Clearance,68620.5,4,0,68616.5
+Reactive,10,Wide jean,Noida,40,0,0,0,0,0,0,15,28,28,0,12,Clearance,71162,48,0,71114
+Reactive,10,Wide jean,Rajouri,21,0,0,0,0,0,0,15,21,21,0,0,Clearance,53371.5,0,0,53371.5
+Reactive,10,Cargo pant,Saket,22,0,0,0,0,0,0,15,18,18,0,4,Clearance,39627,16,0,39611
+Reactive,10,Cargo pant,Gurugram,20,0,0,0,0,0,0,15,17,17,0,3,Clearance,37425.5,12,0,37413.5
+Reactive,10,Cargo pant,Noida,11,0,0,0,0,0,0,15,22,11,11,0,Clearance,24216.5,0,0,24216.5
+Reactive,10,Cargo pant,Rajouri,10,0,0,0,0,0,0,15,16,10,6,0,Clearance,22015,0,0,22015
+Reactive,10,Linen shirt,Saket,13,0,0,0,0,0,0,15,6,6,0,7,Clearance,11679,28,0,11651
+Reactive,10,Linen shirt,Gurugram,21,0,0,0,0,0,0,15,17,17,0,4,Clearance,33090.5,16,0,33074.5
+Reactive,10,Linen shirt,Noida,18,0,0,0,0,0,0,15,7,7,0,11,Clearance,13625.5,44,0,13581.5
+Reactive,10,Linen shirt,Rajouri,22,0,0,0,0,0,0,15,5,5,0,17,Clearance,9732.5,68,0,9664.5
+Reactive,10,Satin blouse,Saket,56,0,0,0,0,0,0,15,8,8,0,48,Clearance,13532,192,0,13340
+Reactive,10,Satin blouse,Gurugram,26,0,0,0,0,0,0,15,1,1,0,25,Clearance,1691.5,100,0,1591.5
+Reactive,10,Satin blouse,Noida,15,0,0,0,0,0,0,15,4,4,0,11,Clearance,6766,44,0,6722
+Reactive,10,Satin blouse,Rajouri,20,0,0,0,0,0,0,15,1,1,0,19,Clearance,1691.5,76,0,1615.5
+Reactive,10,City dress,Saket,20,0,0,0,0,0,0,15,15,15,0,5,Clearance,44497.5,20,0,44477.5
+Reactive,10,City dress,Gurugram,26,0,0,0,0,0,0,15,17,17,0,9,Clearance,50430.5,36,0,50394.5
+Reactive,10,City dress,Noida,12,0,0,0,0,0,0,15,3,3,0,9,Clearance,8899.5,36,0,8863.5
+Reactive,10,City dress,Rajouri,35,0,0,0,0,0,0,15,8,8,0,27,Clearance,23732,108,0,23624
+Reactive,10,Slip dress,Saket,35,0,0,0,0,0,0,15,3,3,0,32,Clearance,7114.5,128,0,6986.5
+Reactive,10,Slip dress,Gurugram,58,0,0,0,0,0,0,15,2,2,0,56,Clearance,4743,224,0,4519
+Reactive,10,Slip dress,Noida,45,0,0,0,0,0,0,15,2,2,0,43,Clearance,4743,172,0,4571
+Reactive,10,Slip dress,Rajouri,60,0,0,0,0,0,0,15,0,0,0,60,Clearance,0,240,0,-240
+Reactive,11,Box tee,Saket,0,0,0,0,0,0,0,30,51,0,51,0,Mark down,0,0,0,0
+Reactive,11,Box tee,Gurugram,0,0,0,0,0,0,0,30,35,0,35,0,Mark down,0,0,0,0
+Reactive,11,Box tee,Noida,0,0,0,0,0,0,0,30,38,0,38,0,Mark down,0,0,0,0
+Reactive,11,Box tee,Rajouri,0,0,0,0,0,0,0,30,27,0,27,0,Mark down,0,0,0,0
+Reactive,11,Rib tank,Saket,34,0,0,0,0,0,0,30,1,1,0,33,Mark down,693,132,0,561
+Reactive,11,Rib tank,Gurugram,17,0,0,0,0,0,0,30,0,0,0,17,Mark down,0,68,0,-68
+Reactive,11,Rib tank,Noida,15,0,0,0,0,0,0,30,1,1,0,14,Mark down,693,56,0,637
+Reactive,11,Rib tank,Rajouri,3,0,0,0,0,0,0,30,3,3,0,0,Mark down,2079,0,0,2079
+Reactive,11,Wide jean,Saket,0,0,0,0,0,0,0,30,37,0,37,0,Mark down,0,0,0,0
+Reactive,11,Wide jean,Gurugram,1,0,0,0,0,0,0,30,30,1,29,0,Mark down,2093,0,0,2093
+Reactive,11,Wide jean,Noida,12,0,0,0,0,0,0,30,43,12,31,0,Mark down,25116,0,0,25116
+Reactive,11,Wide jean,Rajouri,0,0,0,0,0,0,0,30,36,0,36,0,Mark down,0,0,0,0
+Reactive,11,Cargo pant,Saket,4,0,0,0,0,0,0,30,37,4,33,0,Mark down,7252,0,0,7252
+Reactive,11,Cargo pant,Gurugram,3,0,0,0,0,0,0,30,34,3,31,0,Mark down,5439,0,0,5439
+Reactive,11,Cargo pant,Noida,0,0,0,0,0,0,0,30,34,0,34,0,Mark down,0,0,0,0
+Reactive,11,Cargo pant,Rajouri,0,0,0,0,0,0,0,30,17,0,17,0,Mark down,0,0,0,0
+Reactive,11,Linen shirt,Saket,7,0,0,0,0,0,0,30,2,2,0,5,Mark down,3206,20,0,3186
+Reactive,11,Linen shirt,Gurugram,4,0,0,0,0,0,0,30,1,1,0,3,Mark down,1603,12,0,1591
+Reactive,11,Linen shirt,Noida,11,0,0,0,0,0,0,30,2,2,0,9,Mark down,3206,36,0,3170
+Reactive,11,Linen shirt,Rajouri,17,0,0,0,0,0,0,30,3,3,0,14,Mark down,4809,56,0,4753
+Reactive,11,Satin blouse,Saket,48,0,0,0,0,0,0,30,7,7,0,41,Mark down,9751,164,0,9587
+Reactive,11,Satin blouse,Gurugram,25,0,0,0,0,0,0,30,7,7,0,18,Mark down,9751,72,0,9679
+Reactive,11,Satin blouse,Noida,11,0,0,0,0,0,0,30,4,4,0,7,Mark down,5572,28,0,5544
+Reactive,11,Satin blouse,Rajouri,19,0,0,0,0,0,0,30,3,3,0,16,Mark down,4179,64,0,4115
+Reactive,11,City dress,Saket,5,0,0,0,0,0,0,30,18,5,13,0,Mark down,12215,0,0,12215
+Reactive,11,City dress,Gurugram,9,0,0,0,0,0,0,30,26,9,17,0,Mark down,21987,0,0,21987
+Reactive,11,City dress,Noida,9,0,0,0,0,0,0,30,10,9,1,0,Mark down,21987,0,0,21987
+Reactive,11,City dress,Rajouri,27,0,0,0,0,0,0,30,24,24,0,3,Mark down,58632,12,0,58620
+Reactive,11,Slip dress,Saket,32,0,0,0,0,0,0,30,4,4,0,28,Mark down,7812,112,0,7700
+Reactive,11,Slip dress,Gurugram,56,0,0,0,0,0,0,30,3,3,0,53,Mark down,5859,212,0,5647
+Reactive,11,Slip dress,Noida,43,0,0,0,0,0,0,30,4,4,0,39,Mark down,7812,156,0,7656
+Reactive,11,Slip dress,Rajouri,60,0,0,0,0,0,0,30,5,5,0,55,Mark down,9765,220,0,9545
+Reactive,12,Box tee,Saket,0,0,0,0,0,0,0,30,49,0,49,0,Clearance,0,0,0,0
+Reactive,12,Box tee,Gurugram,0,0,0,0,0,0,0,30,33,0,33,0,Clearance,0,0,0,0
+Reactive,12,Box tee,Noida,0,0,0,0,0,0,0,30,23,0,23,0,Clearance,0,0,0,0
+Reactive,12,Box tee,Rajouri,0,0,0,0,0,0,0,30,31,0,31,0,Clearance,0,0,0,0
+Reactive,12,Rib tank,Saket,33,0,0,0,0,0,0,30,3,3,0,30,Clearance,2079,120,1530,3489
+Reactive,12,Rib tank,Gurugram,17,0,0,0,0,0,0,30,1,1,0,16,Clearance,693,64,816,1445
+Reactive,12,Rib tank,Noida,14,0,0,0,0,0,0,30,0,0,0,14,Clearance,0,56,714,658
+Reactive,12,Rib tank,Rajouri,0,0,0,0,0,0,0,30,1,0,1,0,Clearance,0,0,0,0
+Reactive,12,Wide jean,Saket,0,0,0,0,0,0,0,30,37,0,37,0,Clearance,0,0,0,0
+Reactive,12,Wide jean,Gurugram,0,0,0,0,0,0,0,30,44,0,44,0,Clearance,0,0,0,0
+Reactive,12,Wide jean,Noida,0,0,0,0,0,0,0,30,33,0,33,0,Clearance,0,0,0,0
+Reactive,12,Wide jean,Rajouri,0,0,0,0,0,0,0,30,35,0,35,0,Clearance,0,0,0,0
+Reactive,12,Cargo pant,Saket,0,0,0,0,0,0,0,30,3,0,3,0,Clearance,0,0,0,0
+Reactive,12,Cargo pant,Gurugram,0,0,0,0,0,0,0,30,5,0,5,0,Clearance,0,0,0,0
+Reactive,12,Cargo pant,Noida,0,0,0,0,0,0,0,30,8,0,8,0,Clearance,0,0,0,0
+Reactive,12,Cargo pant,Rajouri,0,0,0,0,0,0,0,30,6,0,6,0,Clearance,0,0,0,0
+Reactive,12,Linen shirt,Saket,5,0,0,0,0,0,0,30,1,1,0,4,Clearance,1603,16,531,2118
+Reactive,12,Linen shirt,Gurugram,3,0,0,0,0,0,0,30,2,2,0,1,Clearance,3206,4,132.75,3334.75
+Reactive,12,Linen shirt,Noida,9,0,0,0,0,0,0,30,0,0,0,9,Clearance,0,36,1194.75,1158.75
+Reactive,12,Linen shirt,Rajouri,14,0,0,0,0,0,0,30,4,4,0,10,Clearance,6412,40,1327.5,7699.5
+Reactive,12,Satin blouse,Saket,41,0,0,0,0,0,0,30,11,11,0,30,Clearance,15323,120,3420,18623
+Reactive,12,Satin blouse,Gurugram,18,0,0,0,0,0,0,30,7,7,0,11,Clearance,9751,44,1254,10961
+Reactive,12,Satin blouse,Noida,7,0,0,0,0,0,0,30,6,6,0,1,Clearance,8358,4,114,8468
+Reactive,12,Satin blouse,Rajouri,16,0,0,0,0,0,0,30,5,5,0,11,Clearance,6965,44,1254,8175
+Reactive,12,City dress,Saket,0,0,0,0,0,0,0,30,21,0,21,0,Clearance,0,0,0,0
+Reactive,12,City dress,Gurugram,0,0,0,0,0,0,0,30,30,0,30,0,Clearance,0,0,0,0
+Reactive,12,City dress,Noida,0,0,0,0,0,0,0,30,7,0,7,0,Clearance,0,0,0,0
+Reactive,12,City dress,Rajouri,3,0,0,0,0,0,0,30,17,3,14,0,Clearance,7329,0,0,7329
+Reactive,12,Slip dress,Saket,28,0,0,0,0,0,0,30,3,3,0,25,Clearance,5859,100,4200,9959
+Reactive,12,Slip dress,Gurugram,53,0,0,0,0,0,0,30,10,10,0,43,Clearance,19530,172,7224,26582
+Reactive,12,Slip dress,Noida,39,0,0,0,0,0,0,30,7,7,0,32,Clearance,13671,128,5376,18919
+Reactive,12,Slip dress,Rajouri,55,0,0,0,0,0,0,30,7,7,0,48,Clearance,13671,192,8064,21543

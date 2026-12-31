@@ -1,0 +1,77 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cutline — Fashion inventory lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:#252922;font:14px Arial,sans-serif;--ink:#203e34;--red:#ad4b31;--line:#dedfd7}header,nav,.row,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{background:var(--ink);color:white;padding:17px 5%}b.logo{font:italic bold 29px Georgia;letter-spacing:-1.5px}header span{color:#d7ecaf;font-size:12px}main{max-width:1450px;margin:auto;padding:25px 5%}h1,h2,h3,p{margin:0}h1{font:clamp(38px,4vw,60px) Georgia;letter-spacing:-2px;margin:7px 0}h2{font:26px Georgia;letter-spacing:-.7px}h3{font-size:15px}p,small{color:#64695f;line-height:1.55}small{font-size:12px}.label,th{font:600 10px Arial;letter-spacing:1.35px;text-transform:uppercase;color:#666d60}button,select,input{font:inherit;accent-color:var(--ink)}button,select,input[type=number]{cursor:pointer;border:1px solid #ced1c6;border-radius:7px;padding:10px 13px;background:white;color:inherit}button:hover,button.active,.dark{color:white;background:var(--ink)}nav{justify-content:start;margin:20px 0;gap:6px}nav button{background:transparent;border:0}section,aside,.box{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;min-width:0}.layout{display:grid;grid-template-columns:250px 1fr;gap:18px}aside{align-self:start}aside label{display:block;margin:21px 0;font-size:13px}output{float:right;font-weight:bold}input[type=range]{width:100%;margin:12px 0 0;height:5px}input[type=number]{width:96px}hr{border:0;border-top:1px solid var(--line);margin:18px 0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.box{padding:17px}.box strong{display:block;font:32px Georgia;letter-spacing:-1px;margin:10px 0}.hero{background:#deeec2;border-color:#deeec2}.good{color:#286040}.bad{color:var(--red)}section{margin-bottom:15px}.metrics{margin-bottom:15px}#panel{min-width:0}.chart{width:100%;display:block;margin:12px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:12px 0}td,th{padding:13px 10px;border-bottom:1px solid #eee}td:first-child,th:first-child{text-align:left}th{letter-spacing:.7px}tbody tr:hover{background:#f5f6f1}.note{background:#f3f3eb;padding:13px;border-radius:7px;margin-top:12px;line-height:1.5}.flex{justify-content:start}.sw{display:inline-block;width:16px;height:20px;border-radius:3px;vertical-align:middle;margin-right:9px}.tag{background:#ebf2dc;padding:5px 8px;border-radius:4px}details{padding:14px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:bold}details p{margin-top:10px}footer{margin-top:21px}a{color:#316151}button:disabled{opacity:.55} @media(max-width:1050px){.metrics{grid-template-columns:1fr 1fr}.layout{grid-template-columns:215px 1fr}}@media(max-width:760px){.layout{display:flex;flex-direction:column}aside{width:100%}aside label{margin:12px 0}#controls{display:grid;grid-template-columns:1fr 1fr;gap:9px}main{padding:18px 3%}.box strong{font-size:25px}section,.box{padding:12px}nav button{padding:8px}header span{font-size:11px}}
+</style>
+<header><b class=logo>Cutline /</b><span>RETAIL DECISION LAB &nbsp; · &nbsp; DELHI NCR</span></header>
+<main><div class=row><div><div class=label>Collection 01 &nbsp; / &nbsp; Synthetic data</div><h1>Season planner</h1><p>8 styles &nbsp; / &nbsp; 4 stores &nbsp; / &nbsp; 12 weeks</p></div><div class=flex>Compare against <select id=baseline aria-label="Comparison policy"><option>Seasonal</option><option>Reactive</option></select><button id=exporter class=dark>↓ Ledger CSV</button></div></div>
+<nav id=tabs></nav><div class=layout><aside><div class=row><h3>Scenario</h3><button id=reset>Reset</button></div><hr><div class=row>Seed <input id=seed type=number min=1 max=999999 aria-label="Season seed"></div><div id=controls></div><hr><small>Demand and competitor shocks begin in week 5. A lower quantile adjustment prioritises fewer units over availability.</small></aside><div id=panel></div></div>
+<footer><small>Cutline &nbsp; / &nbsp; All amounts in INR. Contribution excludes fixed overheads, returns and taxes. All scenarios are simulated.</small></footer></main>
+<script id=core>/*ENGINE*/</script>
+<script>
+const $=id=>document.getElementById(id),fmt=x=>Math.round(x).toLocaleString('en-IN'),cash=x=>(x<0?'−':'')+'₹'+(Math.abs(x)/1e5).toFixed(2)+'L',pct=x=>(x*100).toFixed(1)+'%',tabsList=['Overview','Weekly decisions','Experiments','Model notes'];
+let o={...defaults},tab=0,week=1,shop='All stores',metric='stock',runs,a,b,worker,results;
+const config=[['risk','Quantile adjustment',-35,20,' pp'],['lead','Lead time',1,5,' wk'],['premium','Reorder premium',0,55,'%'],['vol','Demand log SD',10,70,'%'],['shock','Demand shift',-50,60,'%'],['rival','Rival discount',0,35,'%']];
+function init(){
+ $('seed').value=o.seed;$('controls').innerHTML=config.map(([k,l,min,max,u])=>`<label><output id="v${k}">${o[k]+u}</output>${l}<input type=range id="${k}" min="${min}" max="${max}" value="${o[k]}"></label>`).join('');
+ for(let [k,l,min,max,u] of config)$(k).oninput=()=>{o[k]=+$(k).value;$('v'+k).textContent=o[k]+u;run()};
+ run()
+}
+function run(){
+ worker?.terminate();worker=null;results=null;runs=policies.map(p=>simulate(o,p,true));render()
+}
+function table(cols,rows){return '<div class=scroll><table><thead><tr>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function select(id,values,value){return '<select aria-label="'+id+'" id="'+id+'">'+values.map(v=>'<option '+(v==value?'selected':'')+'>'+v+'</option>').join('')+'</select>'}
+function chart(){
+ let lines=[a,b].map(r=>r.weekly.map(x=>x[metric])),max=Math.max(1,...lines.flat()),min=Math.min(0,...lines.flat()),X=i=>75+58*i,Y=v=>210-184*(v-min)/(max-min),f=metric==='profit'?cash:fmt;
+ return '<svg class=chart viewBox="0 0 745 246" role=img aria-label="Weekly '+metric+' comparison">'+Array.from({length:5},(_,i)=>{let v=min+(max-min)*i/4;return `<path d="M75 ${Y(v)}H720" stroke="#e6e7df"/><text x="66" text-anchor="end" y="${Y(v)+4}" font-size="12" fill="#697065">${f(v)}</text>`}).join('')+lines.map((l,k)=>{let color=k?'#c36b45':'#225747';return `<polyline fill="none" stroke="${color}" stroke-width="3" points="${l.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`+l.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="4" fill="${color}"><title>${k?b.policy:'Adaptive'} · W${i+1} · ${f(v)}</title></circle>${k?'':'<text x="'+X(i)+'" y="235" text-anchor="middle" font-size="12">W'+(i+1)+'</text>'}`).join('')}).join('')+'</svg>'
+}
+function overview(){
+ return '<div class=metrics>'+[['profit','Contribution',1],['made','Produced',-1],['left','Left over',-1],['lost','Missed units',-1]].map(([k,l,dir],i)=>{
+ let delta=a[k]-b[k],f=i?fmt:cash;
+ return `<div class="box ${i?'':'hero'}"><div class=label>${l}</div><strong>${f(a[k])}</strong><small class="${delta*dir>=0?'good':'bad'}">${delta>0?'+':''}${f(delta)} vs ${b.policy}</small></div>`}).join('')+'</div>'+
+ `<section><div class=row><h2>Season trajectory</h2>${select('measure',['Closing stock','Cumulative contribution','Units ordered','Units sold'],['Closing stock','Cumulative contribution','Units ordered','Units sold'][['stock','profit','orders','units'].indexOf(metric)])}</div><div style="margin-top:14px"><span class=dot style="background:#225747"></span>Adaptive &nbsp; &nbsp; <span class=dot style="background:#c36b45"></span>${b.policy}</div>${chart()}<div class=note><b>${a.made<b.made&&a.profit>b.profit?'Both goals met.':'Trade-off this season.'}</b> Adaptive made ${fmt(Math.abs(a.made-b.made))} ${a.made<b.made?'fewer':'more'} units and earned ${cash(Math.abs(a.profit-b.profit))} ${a.profit>b.profit?'more':'less'} contribution. This is one simulated season.</div></section>
+ <section><h2>Policy comparison</h2>${summary(runs)}<small>Launch is included in production. Sell-through equals sales divided by production.</small></section>`
+}
+function summary(rs){return table(['Policy','Launch','Produced','Sold','Sell-through','Left','Contribution'],rs.map(x=>[x.policy,fmt(x.initial),fmt(x.made),fmt(x.sold),pct(x.sold/x.made),fmt(x.left),cash(x.profit)]))}
+function decisions(){
+ let rows=a.rows.filter(r=>r.week===week&&(shop==='All stores'||r.store===shop));
+ return `<section><div class=row><h2>Buying desk</h2><div class=flex>${select('shop',['All stores',...stores],shop)}${select('wk',Array.from({length:12},(_,i)=>'Week '+(i+1)),'Week '+week)}</div></div>
+ <div class=note>Order <b>${fmt(sum(rows.map(r=>r.order)))}</b> units. ${week===1?'Launch stock is available immediately.':'New orders arrive after '+o.lead+' weeks.'} Forecast shows P10–P90 demand over the next ${Math.min(13-week,o.lead+1)} weeks including this week.</div>
+ ${table(['Style','Store','Forecast','Target','Open','Transit','Buy','Off','Action','Sold','Lost'],rows.map(r=>['<span class=sw style="background:'+styles.find(s=>s.name===r.style).color+'"></span>'+r.style,r.store,r.low+'–'+r.high,r.target,r.opening,r.incoming,'<b>'+r.order+'</b>',r.markdown+'%','<span class=tag>'+r.action+'</span>',r.sales,r.lost]))}
+ <small>Opening includes arrivals. Transit excludes today’s order. Sold and lost are end-of-week outcomes. Discontinue ends new production while existing stock can still sell.</small></section>`
+}
+function experiments(){
+ let x=results?.find(r=>r.policy===b.policy);
+ return `<section><div class=row><h2>Matched seasons</h2><button id=test class=dark ${worker?'disabled':''}>${worker?'Simulating…':'Run 100 seasons'}</button></div><p>Use the current settings and 100 consecutive seeds, starting at ${o.seed}. Each policy sees the same underlying market.</p>
+ ${x?summary(results)+`<div class=note>Adaptive achieved both goals in <b>${fmt(100*x.both)} of 100</b> seasons versus ${x.policy}. Mean contribution difference ${cash(x.gap)}. Approximate 95% interval for the mean [${cash(x.gap-x.margin)}, ${cash(x.gap+x.margin)}].</div>`:''}</section>
+ <section><h2>Reference study</h2><p>Fixed assumptions · 500 unseen seeds · independent of sliders</p>${summary(study.filter(x=>x.label==='validation'))}<div class=note>Adaptive beat Seasonal on both measures in 42% of seasons. Against Reactive it never achieved both in this sample.</div></section>
+ <section><h2>How much risk?</h2><p>Fixed development sample · 100 seasons per setting. Choose the highest contribution within your average production budget.</p>
+ ${table(['Adjustment','Produced','Missed','Contribution','P10 profit','Both vs Seasonal'],study.filter(x=>x.label==='development'&&x.policy==='Adaptive').map(x=>[x.risk+' pp',fmt(x.made),fmt(x.lost),cash(x.profit),cash(x.p10),pct(study.find(y=>y.label===x.label&&y.risk===x.risk&&y.policy==='Seasonal').both)]))}
+ <p>With a 6,100-unit average budget the best tested setting was −15 pp. Validation averaged 6,140, exceeding that development budget. This rule cannot enforce a hard cap.</p></section>`
+}
+function notes(){return '<section><h2>How decisions work</h2>'+[
+ ['What is being maximised?','Contribution = sales receipts + 15% of leftover cost at standard rates − production spend − ₹4 per unit held each week. All costs and rates are invented. There is no factory capacity constraint or minimum order.'],
+ ['What creates demand?','Local demand has a shared style effect and a store effect, a seasonal curve, trend growth and a random Weibull trend lifetime. After expiry demand falls to 14%. Rival discounts reduce demand. Each adjacent pair of styles competes. An empty substitute at opening raises demand 12%. Sales cannot exceed available stock.'],
+ ['What does the planner know?','A 15-point Bayesian demand distribution updates from sales. Selling out is evidence that demand was at least stock. Each week, 32 scenarios model future demand and possible trend expiry. The planner never reads latent demand or future shocks.'],
+ ['Buy and allocate','Each store receives its own order. The basic newsvendor quantile is (price − cost) / (price − salvage). Add the selected percentage points and clamp to 5–98%. Order up to that quantile over lead time plus one review period, subtracting stock and pipeline. No transfers.'],
+ ['Mark down and discontinue','From week 3 compare expected sales and residual value at permanent discounts of 0, 15, 30 or 45%. A discounted line stops receiving orders. From week 4 stop buying when estimated remaining full-price gross margin falls below ₹1,800 per style-store. This is an assumed hurdle.'],
+ ['Benchmarks','Seasonal buys expected full-price demand upfront including trend expiry. Reactive orders through week 8 using up to three recent sales weeks and a 15% buffer. Both reduce prices 15% in week 9 and 30% in week 11.'],
+ ['Interpretation','This is a rolling heuristic. Price and inventory decisions are sequential. Substitution, demand parameters and salvage are assumed. Lost demand is visible for evaluation only. Leftovers do not measure landfill or emissions.']
+ ].map(([h,p])=>'<details open><summary>'+h+'</summary><p>'+p+'</p></details>').join('')+'</section>'}
+function render(){
+ a=runs[0];b=runs.find(x=>x.policy===$('baseline').value);
+ $('tabs').innerHTML=tabsList.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="tab='+i+';render()">'+t+'</button>').join('');
+ $('panel').innerHTML=[overview,decisions,experiments,notes][tab]();
+ if(!tab)$('measure').onchange=e=>{metric=['stock','profit','orders','units'][e.target.selectedIndex];render()};
+ if(tab===1){$('shop').onchange=e=>{shop=e.target.value;render()};$('wk').onchange=e=>{week=e.target.selectedIndex+1;render()}}
+ if(tab===2)$('test').onclick=()=>{
+ let url=URL.createObjectURL(new Blob([$('core').textContent,'\nonmessage=e=>postMessage(trial(e.data))'],{type:'text/javascript'}));
+ function finish(data){results=data;worker?.terminate();worker=null;render()}
+ try{worker=new Worker(url);worker.onmessage=e=>finish(e.data);worker.onerror=()=>finish(trial(o));render()}catch{finish(trial(o))}URL.revokeObjectURL(url)
+ }
+}
+$('baseline').onchange=render;$('seed').onchange=e=>{o.seed=Math.min(999999,Math.max(1,Math.round(+e.target.value)));e.target.value=o.seed;run()};
+$('reset').onclick=()=>{o={...defaults};week=1;shop='All stores';metric='stock';$('baseline').selectedIndex=0;init()};
+$('exporter').onclick=()=>{let rows=runs.flatMap(x=>x.rows.map(r=>({...o,...r}))),link=document.createElement('a');link.href=URL.createObjectURL(new Blob([[Object.keys(rows[0]),...rows.map(r=>Object.values(r))].join('\n')],{type:'text/csv'}));link.download='cutline-'+o.seed+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+const study=/*STUDY*/;init()
+</script></html>
